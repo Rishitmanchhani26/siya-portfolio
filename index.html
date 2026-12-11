@@ -51,6 +51,23 @@ nav .links a.pill{padding:10px 18px}
 #front{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:110px max(5vw,16px) 90px}
 #front .fl{position:relative;z-index:2;text-align:center;will-change:transform,opacity}
 #front .big{width:min(900px,88vw);height:auto;margin:0 auto}
+#front .lw{position:relative;width:min(900px,88vw);margin:0 auto;--x0:50.56%;--w:25.26%;--t:71.04%;--h:24.2%}
+#front .lw .big{position:relative;z-index:1;width:100%}
+#front .selb{position:absolute;z-index:0;left:var(--x0);top:var(--t);height:var(--h);width:0;background:rgba(174,205,241,.5);box-shadow:inset 1px 0 #8FA3AD,inset -1px 0 #8FA3AD}
+#front .dot{position:absolute;z-index:2;width:2.3%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(0);opacity:.85}
+#front .dot.d1{left:var(--x0);top:calc(var(--t) - 3.4%);background:#4A7FC7}
+#front .dot.d2{left:var(--x0);top:calc(var(--t) + var(--h) + 3.2%);background:#7D93CC}
+#front .ibeam{position:absolute;z-index:3;left:var(--x0);top:calc(var(--t) + var(--h)*.5);width:1.6%;transform:translate(-50%,-50%);opacity:0}
+#front .lw.go .selb{animation:selw 6.5s cubic-bezier(.55,.05,.3,1) infinite}
+#front .lw.go .d1{animation:dot1 6.5s ease infinite}
+#front .lw.go .d2{animation:dot2 6.5s cubic-bezier(.55,.05,.3,1) infinite}
+#front .lw.go .ibeam{animation:beam 6.5s cubic-bezier(.55,.05,.3,1) infinite}
+@keyframes selw{0%,12%{width:0;opacity:1}40%,82%{width:var(--w);opacity:1}92%,100%{width:var(--w);opacity:0}}
+@keyframes dot1{0%,10%{transform:translate(-50%,-50%) scale(0)}15%,82%{transform:translate(-50%,-50%) scale(1);opacity:.85}92%,100%{transform:translate(-50%,-50%) scale(1);opacity:0}}
+@keyframes dot2{0%,12%{left:var(--x0);transform:translate(-50%,-50%) scale(0)}16%{transform:translate(-50%,-50%) scale(1)}40%,82%{left:calc(var(--x0) + var(--w));transform:translate(-50%,-50%) scale(1);opacity:.85}92%,100%{left:calc(var(--x0) + var(--w));opacity:0;transform:translate(-50%,-50%) scale(1)}}
+@keyframes beam{0%{left:calc(var(--x0) - 4%);opacity:0}8%{left:var(--x0);opacity:1}12%{left:var(--x0)}40%{left:calc(var(--x0) + var(--w))}52%{left:calc(var(--x0) + var(--w));opacity:1}62%,100%{left:calc(var(--x0) + var(--w) + 3%);opacity:0}}
+@media(prefers-reduced-motion:reduce){#front .selb{width:var(--w)}#front .dot{transform:translate(-50%,-50%) scale(1)}#front .dot.d2{left:calc(var(--x0) + var(--w))}}
+
 #front .tag{margin:clamp(18px,3vw,34px) 0 0;font:400 clamp(17px,2vw,26px)/1.3 "DM Serif Display",serif;color:var(--blue);letter-spacing:.01em}
 #front .tag b{font-weight:400;color:#E5B55F;margin:0 .55em}
 .deco{position:absolute;width:clamp(60px,9vw,130px);opacity:.95;pointer-events:none;animation:drift 9s ease-in-out infinite}
@@ -297,8 +314,12 @@ footer span:last-child{margin-left:auto}
   <img class="deco s3" src="sparkle-blue.svg" alt="" style="right:15%;top:15%;width:clamp(36px,4.5vw,64px)">
   <div class="fl" id="fl">
     <h1 class="sr">3085 designs by Siya Kachhwani</h1>
-    <img class="big" src="logo-big.webp" alt="3085 designs" width="2000" height="643">
-    <p class="tag">invites<b>|</b>cards<b>|</b>custom creative designs</p>
+    <div class="lw" id="lw">
+      <span class="selb" aria-hidden="true"></span>
+      <img class="big" src="logo-front.webp" alt="3085 designs" width="2000" height="627">
+      <span class="dot d1" aria-hidden="true"></span><span class="dot d2" aria-hidden="true"></span>
+      <svg class="ibeam" viewBox="0 0 12 24" aria-hidden="true"><path d="M2 1.5c2 0 3 .8 4 2 1-1.2 2-2 4-2M2 22.5c2 0 3-.8 4-2 1 1.2 2 2 4 2M6 3.5v17M3.5 12h5" fill="none" stroke="#3E0607" stroke-width="1.4" stroke-linecap="round"/></svg>
+    </div>
   </div>
   <div class="hint" id="hint">Scroll <span>↓</span></div>
 </section>
@@ -477,6 +498,7 @@ function onScroll(){
     hint.style.opacity=(1-cl(y/120)).toFixed(3);
   });
 }
+setTimeout(()=>$("#lw").classList.add("go"),500);
 addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onScroll);onScroll();
 
 {
