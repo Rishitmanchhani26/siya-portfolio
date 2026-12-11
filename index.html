@@ -6,7 +6,7 @@
 <title>3085 by Siya Kachhwani</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@1,700&family=Abril+Fatface&family=DM+Serif+Display:ital@0;1&family=Dancing+Script:wght@600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@1,700&family=Abril+Fatface&family=DM+Serif+Display:ital@0;1&family=Dancing+Script:wght@600;700&family=Jost:wght@300;400;500&family=IM+Fell+Double+Pica:ital@0;1&display=swap" rel="stylesheet">
 <style>
 /* VOICE  occasion: a stationery studio's shopfront, warm, chic, a little cheeky
    IDEA   the 3085 visiting card come to life: cream card, red script, blue serif, a four-point sparkle
@@ -112,6 +112,9 @@ nav .links a.pill{padding:10px 18px}
 .sv .e-pop{transform:scale(.2) rotate(-60deg)}.sv .e-spin{transform:scale(.6) rotate(-35deg);transform-origin:40% 40%}
 .sv .e-swing{transform:translateY(-30%) rotate(8deg);transform-origin:50% 0}
 .sv .e-wipe{opacity:1;clip-path:inset(0 100% 0 0)}
+.board{container-type:inline-size}
+.sv .tx{left:52%;width:40%;display:flex;flex-direction:column;align-items:center;text-align:center;font:400 3.7cqw/1.35 "IM Fell Double Pica",serif;color:#7F4F0B}
+.sv .tx .b{color:#2A5DB0}.sv .tx .o{font-style:italic;font-size:4.6cqw;color:#F0A945}
 .sv .ly.on{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
 .sel-box{position:absolute;border:1.5px solid #6DA5C2;pointer-events:none;opacity:0;transition:all .35s ease}
 .sel-box.on{opacity:1}
@@ -121,7 +124,7 @@ nav .links a.pill{padding:10px 18px}
 .rec .bar{width:9cqw;height:.35cqw;border-radius:99px;background:#FAE7BB33;overflow:hidden}.rec .bar b{display:block;height:100%;width:0;background:#FAE7BB}
 .toast{position:absolute;left:50%;top:6.4cqw;transform:translate(-50%,-1cqw);opacity:0;background:#FFFBF2;border:1px solid #E6DCCB;border-radius:99px;padding:.7cqw 1.6cqw;font-size:1.2cqw;color:#3E0607;box-shadow:0 .8cqw 1.6cqw -.8cqw #3E060755;transition:opacity .35s,transform .35s;white-space:nowrap}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-.cur{position:absolute;left:0;top:0;width:2.1cqw;z-index:9;transition:transform .9s cubic-bezier(.45,.05,.25,1);will-change:transform;filter:drop-shadow(0 .15cqw .2cqw #0004)}
+.cur{position:absolute;left:0;top:0;width:2.1cqw;z-index:9;transition:transform .55s cubic-bezier(.45,.05,.25,1);will-change:transform;filter:drop-shadow(0 .15cqw .2cqw #0004)}
 .cur.click{animation:clk .25s}
 @keyframes clk{50%{scale:.8}}
 #studio .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:clamp(28px,4vw,44px)}
@@ -318,11 +321,11 @@ footer span:last-child{margin-left:auto}
     <div class="lid"><div class="scr" id="scr">
       <div class="app-top"><i></i><i></i><i></i><span class="fn">Our Son-shine is here · <b>naming ceremony invite</b></span><span class="ex" id="exBtn">Export</span></div>
       <div class="rail"><span data-t="sel">↖</span><span data-t="shape">▢</span><span data-t="pen">✎</span><span data-t="text">T</span><span data-t="el">✦</span></div>
-      <div class="canvas"><div class="board" id="board"><div class="sv" id="sv"><img class="ly e-fade" data-k="bg" src="inv/bg.webp" alt="" style="left:0.0%;top:0.0%;width:100.0%"><img class="ly e-fade e-slow" data-k="wash" src="inv/wash.webp" alt="" style="left:0.0%;top:0.0%;width:58.61%"><img class="ly e-spin" data-k="sun" src="inv/sun.webp" alt="" style="left:0.0%;top:0.0%;width:63.09%"><img class="ly e-rise" data-k="cloudA" src="inv/cloudA.webp" alt="" style="left:0.0%;top:0.0%;width:33.56%"><img class="ly e-pop" data-k="starA" src="inv/starA.webp" alt="" style="left:5.26%;top:0.0%;width:32.55%"><img class="ly e-rise" data-k="cloudB" src="inv/cloudB.webp" alt="" style="left:0.0%;top:75.26%;width:45.53%"><img class="ly e-pop" data-k="starB" src="inv/starB.webp" alt="" style="left:0.0%;top:77.41%;width:26.96%"><img class="ly e-swing" data-k="moon" src="inv/moon.webp" alt="" style="left:7.94%;top:66.35%;width:37.58%"><img class="ly e-drop" data-k="teddy" src="inv/teddy.webp" alt="" style="left:0.0%;top:55.77%;width:40.83%"><img class="ly e-up" data-k="title1" src="inv/title1.webp" alt="" style="left:59.73%;top:3.1%;width:24.94%"><img class="ly e-up" data-k="title2" src="inv/title2.webp" alt="" style="left:52.13%;top:10.58%;width:40.83%"><img class="ly e-pop" data-k="sp1" src="inv/sp1.webp" alt="" style="left:69.35%;top:22.51%;width:6.6%"><img class="ly e-up" data-k="t19" src="inv/t19.webp" alt="" style="left:55.59%;top:29.04%;width:34.23%"><img class="ly e-wipe" data-k="t20" src="inv/t20.webp" alt="" style="left:56.04%;top:37.63%;width:31.54%"><img class="ly e-up" data-k="t21" src="inv/t21.webp" alt="" style="left:60.29%;top:53.94%;width:25.95%"><img class="ly e-pop" data-k="sp2" src="inv/sp2.webp" alt="" style="left:69.35%;top:56.96%;width:6.71%"><img class="ly e-up" data-k="t11" src="inv/t11.webp" alt="" style="left:53.36%;top:62.45%;width:38.59%"><img class="ly e-pop" data-k="sp3" src="inv/sp3.webp" alt="" style="left:71.14%;top:67.14%;width:3.13%"><img class="ly e-wipe" data-k="line" src="inv/line.webp" alt="" style="left:56.49%;top:90.21%;width:32.44%"><img class="ly e-up" data-k="t44" src="inv/t44.webp" alt="" style="left:41.16%;top:92.44%;width:44.97%"><img class="ly e-wipe e-slow" data-k="sig" src="inv/sig.webp" alt="" style="left:65.21%;top:95.31%;width:29.53%"></div><div class="sel-box" id="selBox"></div></div></div>
+      <div class="canvas"><div class="board" id="board"><div class="sv" id="sv"><img class="ly e-fade" data-k="bg" src="inv/bg.webp" alt="" style="left:0.0%;top:0.0%;width:100.0%"><img class="ly e-fade e-slow" data-k="wash" src="inv/wash.webp" alt="" style="left:0.0%;top:0.0%;width:58.61%"><img class="ly e-spin" data-k="sun" src="inv/sun.webp" alt="" style="left:0.0%;top:0.0%;width:63.09%"><img class="ly e-rise" data-k="cloudA" src="inv/cloudA.webp" alt="" style="left:0.0%;top:0.0%;width:33.56%"><img class="ly e-pop" data-k="starA" src="inv/starA.webp" alt="" style="left:5.26%;top:0.0%;width:32.55%"><img class="ly e-rise" data-k="cloudB" src="inv/cloudB.webp" alt="" style="left:0.0%;top:75.26%;width:45.53%"><img class="ly e-pop" data-k="starB" src="inv/starB.webp" alt="" style="left:0.0%;top:77.41%;width:26.96%"><img class="ly e-swing" data-k="moon" src="inv/moon.webp" alt="" style="left:7.94%;top:66.35%;width:37.58%"><img class="ly e-drop" data-k="teddy" src="inv/teddy.webp" alt="" style="left:0.0%;top:55.77%;width:40.83%"><img class="ly e-up" data-k="title1" src="inv/title1.webp" alt="" style="left:59.73%;top:3.1%;width:24.94%"><img class="ly e-up" data-k="title2" src="inv/title2.webp" alt="" style="left:52.13%;top:10.58%;width:40.83%"><img class="ly e-pop" data-k="sp1" src="inv/sp1.webp" alt="" style="left:69.35%;top:22.51%;width:6.6%"><img class="ly e-wipe" data-k="t20" src="inv/t20.webp" alt="" style="left:56.04%;top:29%;width:31.54%"><img class="ly e-up" data-k="t21" src="inv/t21.webp" alt="" style="left:60.29%;top:45%;width:25.95%"><img class="ly e-pop" data-k="sp2" src="inv/sp2.webp" alt="" style="left:69.35%;top:50.3%;width:6.71%"><img class="ly e-pop" data-k="sp3" src="inv/sp3.webp" alt="" style="left:71.14%;top:64.2%;width:3.13%"><img class="ly e-wipe" data-k="line" src="inv/line.webp" alt="" style="left:56.49%;top:83.6%;width:32.44%"><div class="ly e-up tx" data-k="det" style="top:55%"><span>Sunday, 14 March 2027</span><span>5 pm onwards</span></div><div class="ly e-up tx" data-k="ven" style="top:67.6%"><span>The Garden House</span><span>Ahmedabad</span></div><div class="ly e-up tx" data-k="nm" style="top:86.2%"><span class="b">With love,</span><span class="o">Riya &amp; Aarav</span></div></div><div class="sel-box" id="selBox"></div></div></div>
       <div class="side">
         <h6>Layers</h6>
         <ul id="layers">
-          <li data-l="bg"><em>■</em>Background</li><li data-l="wash"><em>◌</em>Watercolour sky</li><li data-l="sun"><em>☀</em>Sun</li><li data-l="clouds"><em>☁</em>Clouds &amp; stars</li><li data-l="teddy"><em>✿</em>Sleepy teddy</li><li data-l="title"><em>T</em>Our Son-shine is here!</li><li data-l="naming"><em>T</em>Naming Ceremony</li><li data-l="details"><em>T</em>Date &amp; venue</li><li data-l="sig"><em>✎</em>Joyous parents</li>
+          <li data-l="bg"><em>■</em>Background</li><li data-l="wash"><em>◌</em>Watercolour sky</li><li data-l="sun"><em>☀</em>Sun</li><li data-l="clouds"><em>☁</em>Clouds &amp; stars</li><li data-l="teddy"><em>✿</em>Sleepy teddy</li><li data-l="title"><em>T</em>Our Son-shine is here!</li><li data-l="naming"><em>T</em>Naming Ceremony</li><li data-l="details"><em>T</em>Date &amp; venue</li><li data-l="sig"><em>T</em>Riya &amp; Aarav</li>
         </ul>
         <h6>Colours</h6>
         <div class="sw" id="sw"><span style="background:#FFFFFF"></span><span style="background:#FFF3E2"></span><span style="background:#F0A945"></span><span style="background:#2A5DB0"></span><span style="background:#7F4F0B"></span></div>
@@ -478,7 +481,7 @@ addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onS
 const sv=$("#sv");
 const scr=$("#scr"),cur=$("#cur"),board=$("#board"),selBox=$("#selBox"),toast=$("#toast"),exBtn=$("#exBtn"),fnt=$("#fnt"),fntN=$("#fntN"),clock=$("#clock"),recBar=$("#recBar");
 const L=k=>sv.querySelector(`[data-k="${k}"]`),lay=k=>$(`#layers [data-l="${k}"]`),tool=k=>$(`.rail [data-t="${k}"]`),sw=[...document.querySelectorAll("#sw span")];
-const TOTAL=19000;
+const TOTAL=13300;
 const at=(el,fx=.5,fy=.5)=>{const r=el.getBoundingClientRect(),s=scr.getBoundingClientRect();return[r.left-s.left+r.width*fx,r.top-s.top+r.height*fy]};
 const move=(el,fx,fy)=>{const[x,y]=at(el,fx,fy);cur.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`};
 const click=()=>{cur.classList.remove("click");void cur.offsetWidth;cur.classList.add("click")};
@@ -495,33 +498,35 @@ function reset(){
   sw.forEach(s=>s.classList.remove("pick"));setTool("sel");sel();toast.classList.remove("on");fnt.classList.remove("on");fntN.textContent="IM Fell Double Pica";
 }
 const STEPS=[
- [200,()=>move(scr,.5,.55)],
- [600,()=>move(tool("shape"))],[1300,()=>{click();setTool("shape")}],
- [1500,()=>move(board,.3,.3)],[2200,()=>{click();layer("bg");sel("bg")}],
- [2400,()=>move(sw[1])],[3100,()=>{click();sw[1].classList.add("pick");show("bg")}],
- [3300,()=>move(tool("el"))],[3900,()=>{click();setTool("el");sel()}],
- [4100,()=>move(board,.25,.3)],[4800,()=>{click();show("wash");layer("wash");sel("wash")}],
- [5300,()=>move(board,.28,.22)],[5900,()=>{click();show("sun");layer("sun");sel("sun")}],
- [6500,()=>move(board,.18,.82)],[7100,()=>{click();show("cloudA","starA");layer("clouds");sel("cloudB")}],[7400,()=>show("cloudB","starB")],
- [7900,()=>move(board,.2,.76)],[8500,()=>{click();show("moon");sel("moon")}],
- [8900,()=>move(board,.2,.62)],[9500,()=>{click();show("teddy");layer("teddy");sel("teddy")}],
- [10000,()=>move(tool("text"))],[10600,()=>{click();setTool("text");fnt.classList.add("on");sel()}],
- [10800,()=>move(board,.75,.1)],[11400,()=>{click();show("title1");layer("title");sel("title1")}],[11800,()=>{show("title2");sel("title1","title2")}],
- [12200,()=>{move(board,.73,.3);show("sp1")}],[12800,()=>{click();show("t19");sel("t19")}],
- [13100,()=>move(board,.72,.43)],[13600,()=>{click();fntN.textContent="Jimmy Script";show("t20");layer("naming");sel("t20")}],
- [14300,()=>{fntN.textContent="IM Fell Double Pica";move(board,.73,.62);show("t21","sp2")}],[14900,()=>{click();show("t11","sp3");layer("details");sel("t11")}],
- [15500,()=>{move(board,.73,.92);show("line")}],[16100,()=>{click();show("t44");layer("sig");sel("t44")}],[16500,()=>{fntN.textContent="Awesome Lathusca";show("sig");sel("t44","sig")}],
- [17300,()=>{sel();setTool("sel");move(exBtn)}],
- [18000,()=>{click();exBtn.classList.add("press");toast.classList.add("on")}],[18300,()=>exBtn.classList.remove("press")],
- [19000,()=>{toast.classList.remove("on");move(scr,.62,.6)}]
+ [140,()=>move(scr,.5,.55)],
+ [420,()=>move(tool("shape"))],[910,()=>{click();setTool("shape")}],
+ [1050,()=>move(board,.3,.3)],[1540,()=>{click();layer("bg");sel("bg")}],
+ [1680,()=>move(sw[1])],[2170,()=>{click();sw[1].classList.add("pick");show("bg")}],
+ [2310,()=>move(tool("el"))],[2730,()=>{click();setTool("el");sel()}],
+ [2870,()=>move(board,.25,.3)],[3360,()=>{click();show("wash");layer("wash");sel("wash")}],
+ [3710,()=>move(board,.28,.22)],[4130,()=>{click();show("sun");layer("sun");sel("sun")}],
+ [4550,()=>move(board,.18,.82)],[4970,()=>{click();show("cloudA","starA");layer("clouds");sel("cloudB")}],[5180,()=>show("cloudB","starB")],
+ [5530,()=>move(board,.2,.76)],[5950,()=>{click();show("moon");sel("moon")}],
+ [6230,()=>move(board,.2,.62)],[6650,()=>{click();show("teddy");layer("teddy");sel("teddy")}],
+ [7000,()=>move(tool("text"))],[7420,()=>{click();setTool("text");fnt.classList.add("on");sel()}],
+ [7560,()=>move(board,.75,.1)],[7980,()=>{click();show("title1");layer("title");sel("title1")}],[8260,()=>{show("title2");sel("title1","title2")}],
+ [8540,()=>{move(board,.72,.34);show("sp1")}],
+ [8890,()=>{click();fntN.textContent="Jimmy Script";show("t20");layer("naming");sel("t20")}],
+ [9380,()=>{fntN.textContent="IM Fell Double Pica";move(board,.72,.47);show("t21")}],[9730,()=>{click();show("sp2");sel("t21")}],
+ [10010,()=>move(board,.72,.58)],[10360,()=>{click();show("det");layer("details");sel("det")}],
+ [10640,()=>{show("sp3");move(board,.72,.7)}],[10990,()=>{click();show("ven");sel("ven")}],
+ [11270,()=>{move(board,.72,.9);show("line")}],[11620,()=>{click();show("nm");layer("sig");sel("nm")}],
+ [12110,()=>{sel();setTool("sel");move(exBtn)}],
+ [12600,()=>{click();exBtn.classList.add("press");toast.classList.add("on")}],[12810,()=>exBtn.classList.remove("press")],
+ [13300,()=>{toast.classList.remove("on");move(scr,.62,.6)}]
 ];
 let run=0,t0=0,raf=0,visible=false;
 function clockTick(){const p=cl((performance.now()-t0)/TOTAL),m=Math.round(p*194);clock.textContent=`${String(Math.floor(m/60)).padStart(2,"0")}:${String(m%60).padStart(2,"0")}`;recBar.style.width=(p*100).toFixed(1)+"%";if(visible)raf=requestAnimationFrame(clockTick)}
 function play(){
   const id=++run;reset();t0=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(clockTick);
   STEPS.forEach(([t,f])=>setTimeout(()=>{if(id===run)f()},t));
-  setTimeout(()=>{if(id===run)sv.classList.add("out")},TOTAL+2600);
-  setTimeout(()=>{if(id===run&&visible)play()},TOTAL+3300);
+  setTimeout(()=>{if(id===run)sv.classList.add("out")},TOTAL+2200);
+  setTimeout(()=>{if(id===run&&visible)play()},TOTAL+2800);
 }
 if(reduce){sv.querySelectorAll(".ly").forEach(e=>e.classList.add("on"));document.querySelectorAll("#layers li").forEach(l=>l.classList.add("on"));sw[1].classList.add("pick");clock.textContent="03:14";recBar.style.width="100%";move(scr,.62,.6)}
 else new IntersectionObserver(([e])=>{if(e.isIntersecting&&!visible){visible=true;play()}else if(!e.isIntersecting&&visible){visible=false;run++;cancelAnimationFrame(raf)}},{threshold:.25}).observe(scr);
