@@ -30,18 +30,16 @@ h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.08;letter-spacing
 /* nav */
 nav{position:fixed;z-index:50;top:14px;left:50%;transform:translateX(-50%);width:calc(100% - 2 * max(2.5vw,12px));display:flex;align-items:center;gap:16px;padding:10px 12px 10px 22px;border-radius:24px;background:color-mix(in srgb,#FFF7E4 58%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid #FFFFFF80;box-shadow:0 10px 30px -14px #3E060740,inset 0 1px 0 #FFFFFFA0;transition:width .6s cubic-bezier(.3,1,.4,1),top .4s,padding .4s,border-radius .4s,background .4s}
 nav.small{top:10px;width:min(780px,calc(100% - 24px));padding:6px 8px 6px 18px;border-radius:999px;background:color-mix(in srgb,#FFF7E4 90%,transparent)}
-nav .lg{transition:font-size .4s}nav.small .lg{font-size:30px}
+nav .lg{transition:height .4s}nav.small .lg{height:34px}
 .logo{display:flex;align-items:center;text-decoration:none}
 h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing:0;color:var(--red)}
-.lg{position:relative;display:inline-block;font:400 36px/1 var(--fat);color:var(--blue);letter-spacing:-.01em;padding-bottom:.18em}
-.lg i{position:relative;font-style:normal}
-.lg i svg{position:absolute;left:50%;top:52%;width:.5em;height:.5em;transform:translate(-50%,-50%)}
-.lg em{position:absolute;left:46%;bottom:-.06em;font:700 .44em/1 var(--hand);color:var(--red);font-style:normal;transform:rotate(-3deg);white-space:nowrap}
+.lg{display:block;height:42px;width:auto}
 
-.logo img{width:38px;height:38px;object-fit:contain}
+.logo img.lg{width:auto;max-width:none}
 nav .links{margin-left:auto;display:flex;gap:clamp(10px,2.4vw,28px);align-items:center;flex-wrap:wrap}
 nav .links a{text-decoration:none;font:400 15px var(--caps);letter-spacing:.04em;padding:10px 2px}
 nav .links a:hover{color:var(--kraft)}
+nav .links a.pill{padding:10px 18px}
 .pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg)!important;text-decoration:none;border:0;font:500 15px var(--txt);transition:transform .2s,background .2s}
 .pill:hover{transform:translateY(-2px) rotate(-1.5deg);background:var(--kraft)}
 .pill.ghost{background:transparent;color:inherit!important;border:1.5px solid currentColor}
@@ -52,8 +50,8 @@ nav .links a:hover{color:var(--kraft)}
 .stage{position:sticky;top:0;height:100svh;overflow:hidden;perspective:1400px}
 .stage>*{position:absolute}
 .ht{left:0;right:0;text-align:center;padding:0 max(5vw,16px);will-change:transform,opacity}
-.ht h1{font-size:clamp(40px,6.4vw,96px);color:var(--ink)}
-.ht p{margin:14px auto 0;font:500 clamp(18px,2vw,26px)/1.3 var(--tag);color:var(--kraft)}
+.ht h1{margin:0;line-height:0}.ht h1 .hl{display:block;margin:0 auto;width:min(760px,86vw);height:auto}
+.ht p{margin:14px auto 0;font:400 clamp(17px,1.9vw,24px)/1.3 "DM Serif Display",serif;color:var(--blue)}
 .pc{left:0;top:0;will-change:transform}
 .eback{border-radius:12px;background:linear-gradient(180deg,#9CC3D7,#A8CBDD);box-shadow:0 40px 60px -30px #3E060766}
 #eflapB{background:radial-gradient(circle,#FAE7BB 1.4px,transparent 1.6px) 0 0/16px 16px,#6B0B0C}
@@ -231,7 +229,7 @@ dialog[open]{animation:pop .35s cubic-bezier(.3,1.3,.5,1)}
 .ct h2{font-size:clamp(40px,5.8vw,76px);color:var(--red)}
 .ct .svc{font:400 clamp(20px,2.4vw,30px) var(--tag);color:var(--blue);margin:14px 0 26px}
 .ct .rule{width:min(360px,80%);height:3px;background:var(--gold);margin:0 0 20px}
-.ct .name{font:700 italic clamp(32px,3.6vw,46px)/1.1 var(--script);color:var(--blue);margin:0}
+.ct .name{margin:0;line-height:0}.ct .name img{width:min(330px,70vw);height:auto}
 .ct .det{font:400 clamp(19px,2vw,24px) var(--tag);color:var(--red);margin:8px 0 24px;display:flex;flex-wrap:wrap;gap:4px 18px}
 .ct .det a{text-decoration:none;white-space:nowrap}
 .ct .btns{display:flex;flex-wrap:wrap;gap:10px}
@@ -250,7 +248,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--sun);outline:none}
 @media(max-width:420px){.row2{grid-template-columns:1fr}}
 .out{font:italic 500 17px var(--tag);color:var(--kraft);min-height:1.4em;margin:0}
 footer{background:var(--ink);color:var(--petal);padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;font:400 14px var(--caps)}
-footer .lg{font-size:26px}footer .lg em{color:var(--bg)}footer .lg i svg path{fill:var(--bg)}
+footer .lg{height:40px}
 footer span:last-child{margin-left:auto}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#hero{height:100svh}}
@@ -258,7 +256,7 @@ footer span:last-child{margin-left:auto}
 </head>
 <body>
 <nav>
-  <a class="logo" href="#top" aria-label="3085 designs home"><span class="lg">3<i>0<svg viewBox="0 0 100 100"><path d="M50 0C53 36 64 47 100 50C64 53 53 64 50 100C47 64 36 53 0 50C36 47 47 36 50 0Z" fill="#6B0B0C"/></svg></i>85<em>designs</em></span></a>
+  <a class="logo" href="#top" aria-label="3085 designs home"><img class="lg" src="logo.webp" alt="3085 designs" width="1100" height="345"></a>
   <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a class="pill" href="#contact">Let's talk</a></div>
 </nav>
 
@@ -268,8 +266,8 @@ footer span:last-child{margin-left:auto}
     <img class="deco" id="d2" src="sparkle-red.svg" alt="">
     <img class="deco" id="d3" src="sparkle-blue.svg" alt="">
     <div class="ht" id="ht">
-      <h1>Beautifully designed, thoughtfully created</h1>
-      <p>Invitations, wedding stationery, wardrobe planners and logos by Siya Kachhwani</p>
+      <h1><img class="hl" src="headline.webp" alt="Beautifully designed, thoughtfully created" width="1400" height="309"></h1>
+      <p>invites&nbsp;&nbsp;|&nbsp;&nbsp;cards&nbsp;&nbsp;|&nbsp;&nbsp;custom creative designs</p>
     </div>
     <div class="pc mate rsvp" id="rsvp"><b>RSVP</b><span>Kindly reply by 14 January</span></div>
     <div class="pc mate menu" id="menu"><b>Menu</b><span>Dinner under the stars</span></div>
@@ -350,7 +348,7 @@ footer span:last-child{margin-left:auto}
       <h2>Let's make something lovely together</h2>
       <p class="svc">invites | cards | custom creative designs</p>
       <div class="rule"></div>
-      <p class="name">Siya Kachhwani</p>
+      <p class="name"><img src="name.webp" alt="Siya Kachhwani" width="900" height="132"></p>
       <p class="det"><a href="tel:+919879810568">+91 98798 10568</a><a href="mailto:3085.siyak@gmail.com">3085.siyak@gmail.com</a></p>
       <div class="btns">
         <a class="pill" href="mailto:3085.siyak@gmail.com">Email me</a>
@@ -373,7 +371,7 @@ footer span:last-child{margin-left:auto}
 </section>
 
 <footer>
-  <a class="logo" href="#top" aria-label="3085 designs"><span class="lg">3<i>0<svg viewBox="0 0 100 100"><path d="M50 0C53 36 64 47 100 50C64 53 53 64 50 100C47 64 36 53 0 50C36 47 47 36 50 0Z" fill="#6B0B0C"/></svg></i>85<em>designs</em></span></a>
+  <a class="logo" href="#top" aria-label="3085 designs"><img class="lg" src="logo-cream.webp" alt="3085 designs" width="1100" height="345"></a>
   <span>Beautifully designed, thoughtfully created</span>
   <span>© 2026 Siya Kachhwani</span>
 </footer>
