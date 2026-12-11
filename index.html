@@ -51,24 +51,12 @@ nav .links a.pill{padding:10px 18px}
 #front{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:110px max(5vw,16px) 90px}
 #front .fl{position:relative;z-index:2;text-align:center;will-change:transform,opacity}
 #front .big{width:min(900px,88vw);height:auto;margin:0 auto}
-#front .lw{position:relative;width:min(900px,88vw);aspect-ratio:2000/868;margin:calc(min(900px,88vw)*-.0999) auto 0;--x0:50.56%;--w:25.26%;--t:74.375%;--h:17.5%}
-#front .ly{position:absolute;left:0;top:0;width:100%;height:auto;z-index:1}
-#front .dg{position:absolute;inset:0;z-index:1;clip-path:inset(23.02% -30% -60% -30%)}
-#front .l8{transform-origin:63.5% 36.6%}
-#front .lsp{transform-origin:39.9% 61.1%;z-index:2}#front .lde{z-index:2}
-#front .lw.build .l8{animation:e8 2.9s cubic-bezier(.65,0,.25,1) .15s both}
-#front .lw.build .l30{animation:rise 1s cubic-bezier(.2,.8,.2,1) 2.05s both}
-#front .lw.build .l5{animation:rise 1s cubic-bezier(.2,.8,.2,1) 2.2s both}
-#front .lw.build .lsp{animation:spk .8s cubic-bezier(.3,1.5,.5,1) 3.05s both}
-#front .lw.build .lde{animation:wipe 1.1s cubic-bezier(.4,0,.3,1) 3.5s both}
-@keyframes e8{0%{opacity:0;transform:translate(-13.5%,30%) scale(.6)}22%{opacity:1;transform:translate(-13.5%,30%) scale(1.1)}48%{transform:translate(-13.5%,30%) scale(1.1)}100%{opacity:1;transform:none}}
-@keyframes rise{from{opacity:0;transform:translateY(14%)}to{opacity:1;transform:none}}
-@keyframes spk{from{opacity:0;transform:scale(0) rotate(-140deg)}to{opacity:1;transform:none}}
-@keyframes wipe{from{clip-path:inset(0 47.1% 0 0)}to{clip-path:inset(0 0 0 0)}}
+#front .lw{position:relative;width:min(900px,88vw);margin:0 auto;--x0:50.56%;--w:25.26%;--t:71.04%;--h:24.2%}
+#front .lw .big{position:relative;z-index:1;width:100%}
 #front .selb{position:absolute;z-index:0;left:var(--x0);top:var(--t);height:var(--h);width:0;background:rgba(174,205,241,.5);box-shadow:inset 1px 0 #8FA3AD,inset -1px 0 #8FA3AD}
 #front .dot{position:absolute;z-index:2;width:2.3%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(0);opacity:.85}
-#front .dot.d1{left:var(--x0);top:calc(var(--t) - 2.46%);background:#4A7FC7}
-#front .dot.d2{left:var(--x0);top:calc(var(--t) + var(--h) + 2.31%);background:#7D93CC}
+#front .dot.d1{left:var(--x0);top:calc(var(--t) - 3.4%);background:#4A7FC7}
+#front .dot.d2{left:var(--x0);top:calc(var(--t) + var(--h) + 3.2%);background:#7D93CC}
 #front .ibeam{position:absolute;z-index:3;left:var(--x0);top:calc(var(--t) + var(--h)*.5);width:1.6%;transform:translate(-50%,-50%);opacity:0}
 #front .lw.go .selb{animation:selw 6.5s cubic-bezier(.55,.05,.3,1) infinite}
 #front .lw.go .d1{animation:dot1 6.5s ease infinite}
@@ -328,8 +316,7 @@ footer span:last-child{margin-left:auto}
     <h1 class="sr">3085 designs by Siya Kachhwani</h1>
     <div class="lw" id="lw">
       <span class="selb" aria-hidden="true"></span>
-      <div class="dg"><img class="ly l30" src="lg-b30.webp" alt="3085 designs" width="2000" height="868"><img class="ly l8" src="lg-eight.webp" alt="" width="2000" height="868"><img class="ly l5" src="lg-five.webp" alt="" width="2000" height="868"></div>
-      <img class="ly lsp" src="lg-spark.webp" alt="" width="2000" height="868"><img class="ly lde" src="lg-des.webp" alt="" width="2000" height="868">
+      <img class="big" src="logo-front.webp" alt="3085 designs" width="2000" height="627">
       <span class="dot d1" aria-hidden="true"></span><span class="dot d2" aria-hidden="true"></span>
       <svg class="ibeam" viewBox="0 0 12 24" aria-hidden="true"><path d="M2 1.5c2 0 3 .8 4 2 1-1.2 2-2 4-2M2 22.5c2 0 3-.8 4-2 1 1.2 2 2 4 2M6 3.5v17M3.5 12h5" fill="none" stroke="#3E0607" stroke-width="1.4" stroke-linecap="round"/></svg>
     </div>
@@ -511,7 +498,7 @@ function onScroll(){
     hint.style.opacity=(1-cl(y/120)).toFixed(3);
   });
 }
-$("#lw").classList.add("build");setTimeout(()=>$("#lw").classList.add("go"),reduce?0:4700);
+setTimeout(()=>$("#lw").classList.add("go"),500);
 addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onScroll);onScroll();
 
 {
