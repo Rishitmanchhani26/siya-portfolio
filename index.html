@@ -605,7 +605,7 @@ stack.innerHTML=FOLDERS.map((f,i)=>{const L=LOOK[i%LOOK.length],tx=4+i*(70/Math.
   return `<button class="fd" type="button" data-i="${i}" style="--c:${L.c};--ink:${L.ink};--tx:${tx.toFixed(1)}%;--txm:${i%2?50:4}%;z-index:${i+1}" aria-label="Open ${esc(f.name)} folder, ${f.items.length} pieces">
     <span class="papers" aria-hidden="true">${papers}</span>
     <span class="tab">${esc(f.name)}</span>
-    <span class="body"><span class="meta"><b>${String(i+1).padStart(2,"0")}</b>${f.items.length} pieces<span>. ${esc(f.blurb)}</span></span><span class="go">Open folder ↗</span></span>
+    <span class="body"><span class="meta"><b>${String(i+1).padStart(2,"0")}</b>${f.items.length} pieces<span>. ${esc(f.blurb)}</span></span></span>
   </button>`}).join("");
 stack.addEventListener("click",e=>{const b=e.target.closest(".fd");if(b)openFolder(+b.dataset.i)});
 const dlg=$("#dlg"),view=$("#view");let cur=null,vi=0;
