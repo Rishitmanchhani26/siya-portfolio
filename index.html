@@ -100,7 +100,9 @@ nav .links a.pill{padding:11px 20px;color:#FAE7BB;font-size:17px}
 .xl:before{content:"";position:absolute;left:50%;width:1px;height:18px;background:var(--red);opacity:.6}
 .xl.up:before{top:100%}.xl.dn:before{bottom:100%}
 @media(max-width:700px){.xl:before{display:none}.xl>div{font-size:12px;white-space:normal;width:28vw}.xl small{font-size:8.5px;letter-spacing:.08em}.xl .chips{display:none}.xl em{display:none}}
-.xstep{position:absolute;bottom:clamp(18px,4vh,36px);left:50%;transform:translateX(-50%);font:400 13px/1 "DM Serif Display",serif;letter-spacing:.24em;text-transform:uppercase;color:var(--red);z-index:3;white-space:nowrap}
+.xstep{position:absolute;bottom:clamp(18px,4.5vh,44px);left:50%;transform:translateX(-50%);z-index:3;text-align:center;width:min(92vw,760px)}
+.xstep p{margin:0;transition:opacity .35s}.xstep .xs1{font:400 clamp(22px,2.6vw,36px)/1.15 "DM Serif Display",serif;color:var(--red)}
+.xstep .xs2{margin-top:8px;font:400 clamp(11px,1vw,13px)/1.3 "DM Serif Display",serif;letter-spacing:.22em;text-transform:uppercase;color:var(--blue)}
 @media(max-width:600px){.xl i{width:16px}.xl div{font-size:13px;white-space:normal;max-width:38vw}.xl small{font-size:9.5px;letter-spacing:.1em}.xl .chips b{width:11px;height:11px}}
 @media(max-width:600px){#front .s3{display:none}}
 /* invite artboard (shared by screen and product) */
@@ -299,9 +301,9 @@ footer{font-size:15px}
     <h2 class="sr">Beautifully designed, thoughtfully created</h2>
     <img class="hl" src="headline.webp" alt="" width="1400" height="309">
     <p class="xk">Every layer, on show</p>
-    <div class="xwrap"><div class="x3" id="x3" role="img" aria-label="An invitation separating into its seven layers: paper, watercolour sky, sun illustration, clouds and stars, hanging moon, teddy and typography"><div class="pl"><img class="ly" src="inv/bg.webp" alt="" style="left:0%;top:0%;width:100%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/wash.webp" alt="" style="left:0%;top:0%;width:58.61%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/sun.webp" alt="" style="left:0%;top:0%;width:63.09%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/cloudA.webp" alt="" style="left:0%;top:0%;width:33.56%"><img class="ly" src="inv/starA.webp" alt="" style="left:5.26%;top:0%;width:32.55%"><img class="ly" src="inv/cloudB.webp" alt="" style="left:0%;top:75.26%;width:45.53%"><img class="ly" src="inv/starB.webp" alt="" style="left:0%;top:77.41%;width:26.96%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/moon.webp" alt="" style="left:7.94%;top:66.35%;width:37.58%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/teddy.webp" alt="" style="left:0%;top:55.77%;width:40.83%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/title1.webp" alt="" style="left:59.73%;top:3.1%;width:24.94%"><img class="ly" src="inv/title2.webp" alt="" style="left:52.13%;top:10.58%;width:40.83%"><img class="ly" src="inv/sp1.webp" alt="" style="left:69.35%;top:22.51%;width:6.6%"><img class="ly" src="inv/t20.webp" alt="" style="left:56.04%;top:29%;width:31.54%"><img class="ly" src="inv/t21.webp" alt="" style="left:60.29%;top:45%;width:25.95%"><img class="ly" src="inv/sp2.webp" alt="" style="left:69.35%;top:50.3%;width:6.71%"><div class="ly tx" style="top:55%"><span>Sunday, 14 March 2027</span><span>5 pm onwards</span></div><img class="ly" src="inv/sp3.webp" alt="" style="left:71.14%;top:64.2%;width:3.13%"><div class="ly tx" style="top:67.6%"><span>The Garden House</span><span>Ahmedabad</span></div><img class="ly" src="inv/line.webp" alt="" style="left:56.49%;top:83.6%;width:32.44%"><div class="ly tx" style="top:86.2%"><span class="b">With love,</span><span class="o">Riya &amp; Aarav</span></div><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div></div></div>
-    <div class="xl"><div><em>01</em>Paper<small>Warm cream stock</small><span class="chips"><b style="background:#FFF3E2"></b></span></div></div><div class="xl"><div><em>02</em>Watercolour sky<small>Hand-painted washes</small></div></div><div class="xl"><div><em>03</em>Hero illustration<small>The sleepy sun</small></div></div><div class="xl"><div><em>04</em>Clouds &amp; stars<small>Sticker set</small></div></div><div class="xl"><div><em>05</em>Hanging moon<small>Mobile charm</small></div></div><div class="xl"><div><em>06</em>Sleepy teddy<small>Character sticker</small></div></div><div class="xl"><div><em>07</em>Typography<small>IM Fell · Jimmy Script</small><span class="chips"><b style="background:#F0A945"></b><b style="background:#2A5DB0"></b><b style="background:#7F4F0B"></b></span></div></div>
-    <p class="xstep" id="xstep">Scroll to take it apart</p>
+    <div class="xwrap"><div class="x3" id="x3" role="img" aria-label="An invitation separating into its five layers: paper, watercolour sky, sun illustration, stickers and typography"><div class="pl"><img class="ly" src="inv/bg.webp" alt="" style="left:0%;top:0%;width:100%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/wash.webp" alt="" style="left:0%;top:0%;width:58.61%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/sun.webp" alt="" style="left:0%;top:0%;width:63.09%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/cloudA.webp" alt="" style="left:0%;top:0%;width:33.56%"><img class="ly" src="inv/starA.webp" alt="" style="left:5.26%;top:0%;width:32.55%"><img class="ly" src="inv/cloudB.webp" alt="" style="left:0%;top:75.26%;width:45.53%"><img class="ly" src="inv/starB.webp" alt="" style="left:0%;top:77.41%;width:26.96%"><img class="ly" src="inv/moon.webp" alt="" style="left:7.94%;top:66.35%;width:37.58%"><img class="ly" src="inv/teddy.webp" alt="" style="left:0%;top:55.77%;width:40.83%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="inv/title1.webp" alt="" style="left:59.73%;top:3.1%;width:24.94%"><img class="ly" src="inv/title2.webp" alt="" style="left:52.13%;top:10.58%;width:40.83%"><img class="ly" src="inv/sp1.webp" alt="" style="left:69.35%;top:22.51%;width:6.6%"><img class="ly" src="inv/t20.webp" alt="" style="left:56.04%;top:29%;width:31.54%"><img class="ly" src="inv/t21.webp" alt="" style="left:60.29%;top:45%;width:25.95%"><img class="ly" src="inv/sp2.webp" alt="" style="left:69.35%;top:50.3%;width:6.71%"><div class="ly tx" style="top:55%"><span>Sunday, 14 March 2027</span><span>5 pm onwards</span></div><img class="ly" src="inv/sp3.webp" alt="" style="left:71.14%;top:64.2%;width:3.13%"><div class="ly tx" style="top:67.6%"><span>The Garden House</span><span>Ahmedabad</span></div><img class="ly" src="inv/line.webp" alt="" style="left:56.49%;top:83.6%;width:32.44%"><div class="ly tx" style="top:86.2%"><span class="b">With love,</span><span class="o">Riya &amp; Aarav</span></div><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div></div></div>
+    <div class="xl"><div><em>01</em>Paper<small>Warm cream stock</small><span class="chips"><b style="background:#FFF3E2"></b></span></div></div><div class="xl"><div><em>02</em>Watercolour sky<small>Hand-painted washes</small></div></div><div class="xl"><div><em>03</em>Hero illustration<small>The sleepy sun</small></div></div><div class="xl"><div><em>04</em>Stickers<small>Clouds, stars, moon &amp; teddy</small></div></div><div class="xl"><div><em>05</em>Typography<small>IM Fell · Jimmy Script</small><span class="chips"><b style="background:#F0A945"></b><b style="background:#2A5DB0"></b><b style="background:#7F4F0B"></b></span></div></div>
+    <div class="xstep" id="xstep"><p class="xs1" id="xs1">You imagine it. I bring it to life.</p><p class="xs2" id="xs2">Scroll to take it apart</p></div>
   </div>
 </section>
 <section id="work">
@@ -441,14 +443,14 @@ addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onS
 
 {
 /* exploded view: the invite separates into its layers, then snaps back */
-const sec=$("#studio"),stage=$("#xstage"),x3=$("#x3"),pls=[...x3.querySelectorAll(".pl")],labs=[...stage.querySelectorAll(".xl")],step=$("#xstep");
+const xs1=$("#xs1"),xs2=$("#xs2"),sec=$("#studio"),stage=$("#xstage"),x3=$("#x3"),pls=[...x3.querySelectorAll(".pl")],labs=[...stage.querySelectorAll(".xl")],step=$("#xstep");
 let X={};const HL=[$("#xstage .hl"),$("#xstage .xk")];
 function xLayout(){
   const W=stage.clientWidth,H=stage.clientHeight,ph=W<700;
   const top=$("#xstage .xk").getBoundingClientRect().bottom-stage.getBoundingClientRect().top;
-  const avail=H-top-60,n=pls.length;
+  const avail=H-top-150,n=pls.length;
   let cw,ch;
-  if(ph){cw=Math.min(W*.27,(H-230)/(3*1.42)*894/1257);ch=cw*1257/894;}
+  if(ph){cw=Math.min(W*.27,(H-280)/(2*1.42)*894/1257);ch=cw*1257/894;}
   else{cw=Math.min(250,W*.92/6.6,(H-260)*.711);ch=cw*1257/894;}
   const fcw=Math.min(ph?W*.62:340,avail*.711*.92),fs=fcw/cw;
   X={W,H,ph,cw,ch,n,fs,cy0:top+14+avail/2,cyE:ph?H*.47:H*.5,dx:ph?0:(W*.92-cw)/((n-1)*.95),dy:ch*.36};
@@ -464,7 +466,7 @@ function xFrame(){
   const lx=ph?W/2:W*.47;
   x3.style.transform=`translate(${(lerp(W/2,lx,cl(e*2))-W/2).toFixed(1)}px,${(cy-ch/2).toFixed(1)}px) scale(${sc.toFixed(4)}) rotateX(${(e*(ph?8:6)).toFixed(2)}deg) rotateY(${(e*(ph?0:-16)).toFixed(2)}deg)`;
   pls.forEach((pl,i)=>{const ei=ease(cl(e*1.5-(n-1-i)*.07));
-    const row=Math.floor(i/3),col=row===2?1:i%3,tx=ph?(col-1)*cw*1.14:(i-mid)*dx,ty=ph?(row-1)*ch*1.42:0,tz=i*(ph?4:26);
+    const row=Math.floor(i/3),col=row===1?(i-3)+.5:i%3,tx=ph?(col-1)*cw*1.14:(i-mid)*dx,ty=ph?(row-.5)*ch*1.42:0,tz=i*(ph?4:26);
     pl.style.transform=`translate3d(${(tx*ei).toFixed(1)}px,${(ty*ei).toFixed(1)}px,${(tz*ei).toFixed(1)}px)`;
     pl.style.setProperty("--sh",(cl(e*1.4)*.92).toFixed(3))});
   const ho=1-cl(e*1.8);HL.forEach(h=>{h.style.opacity=ho.toFixed(3);h.style.transform=`translateY(${(-e*40).toFixed(1)}px)`});
@@ -473,7 +475,8 @@ function xFrame(){
     const x=m.left-s.left,y=m.top-s.top;
     l.style.transform=ph?`translate(${x.toFixed(1)}px,${(y+6).toFixed(1)}px) translateX(-50%)`:`translate(${x.toFixed(1)}px,${(y+(up?-22:22)).toFixed(1)}px) translate(-50%,${up?"-100%":"0"})`;
     l.style.opacity=lo.toFixed(3)});
-  step.textContent=p<.05?"Scroll to take it apart":p<.7?"Seven layers, built by hand":"…and back together";
+  const ph2=p<.05?0:p<.7?1:2;if(ph2!==X.ph2){X.ph2=ph2;const T=[["You imagine it. I bring it to life.","Scroll to take it apart"],["Five layers, built by hand.","Painted, drawn and placed with care"],["Made to feel unmistakably yours.","…and back together"]][ph2];
+    [xs1,xs2].forEach(e=>e.style.opacity=0);setTimeout(()=>{xs1.textContent=T[0];xs2.textContent=T[1];xs1.style.opacity=xs2.style.opacity=1},200)}
 }
 addEventListener("scroll",()=>requestAnimationFrame(xFrame),{passive:true});addEventListener("resize",xLayout);
 xLayout();if(document.fonts)document.fonts.ready.then(xLayout);
