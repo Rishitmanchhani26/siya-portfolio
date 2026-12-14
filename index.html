@@ -178,7 +178,7 @@ dialog[open]{animation:pop .35s cubic-bezier(.3,1.3,.5,1)}
 .ph-planner i{position:absolute;top:9%;font-size:12cqw}
 .ph-logo{aspect-ratio:1;width:66%}
 dialog[data-kind="logo"] .frame{aspect-ratio:1}
-dialog[data-kind="custom"] .samp .frame img{object-fit:contain}
+dialog[data-kind="custom"] .samp .frame img,dialog[data-kind="card"] .samp .frame img{object-fit:contain}
 .ph-logo::before{inset:14%;border-radius:50%;border-width:2px}
 .ph-card{aspect-ratio:7/5;width:78%;background:linear-gradient(90deg,#fff 50%,#FDF1D6 0)}
 .ph-card::before{inset:0 50% 0 auto;border:0;border-right:1px dashed currentColor}
@@ -190,7 +190,7 @@ dialog[data-kind="custom"] .samp .frame img{object-fit:contain}
 #about .swoosh{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .ab{position:relative;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr);gap:clamp(24px,4vw,64px);align-items:center}
 @media(max-width:860px){.ab{grid-template-columns:1fr}}
-.poster{position:relative;width:100%;margin:56px auto 0;background:#FFF7E4;border-radius:28px;padding:clamp(10px,2vw,22px);box-shadow:0 40px 60px -34px #3E060799}
+.poster{position:relative;width:100%;max-width:600px;margin:56px auto 0;background:#FFF7E4;border-radius:28px;padding:clamp(10px,2vw,22px);box-shadow:0 40px 60px -34px #3E060799}
 .siya{display:block;width:100%;height:auto}
 .hsw{position:absolute;inset:clamp(10px,2vw,22px)}
 .item{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;padding:0;border-radius:50%;background:transparent;display:grid;place-items:center;z-index:2}
@@ -334,16 +334,16 @@ footer{font-size:15px}
   <div class="wrap ab">
     <div class="poster" id="poster">
       <div class="clouds"><button class="cloud" id="cloud" aria-label="Next thought"><span id="thought">What story should this design tell?</span></button></div>
-      <img class="siya" src="siya.webp" alt="Illustration of Siya lying among her stationery, with a laptop, coffee, sketchbook and binders" width="1200" height="825">
+      <img class="siya" src="siya.webp" alt="Illustration of Siya at her desk with a laptop, iced coffee, sunflowers, books and colour swatches" width="1201" height="1239">
       <div class="hsw">
         <div class="pop" id="pop" role="dialog" aria-live="polite" aria-hidden="true"></div>
-        <button class="item" data-k="laptop" style="left:17%;top:63%" aria-label="How I work"><span class="lbl">How I work</span></button>
-        <button class="item" data-k="coffee" style="left:36%;top:73%" aria-label="Coffee first"><span class="lbl">Coffee first</span></button>
-        <button class="item" data-k="sketch" style="left:69%;top:84%" aria-label="Sketchbook"><span class="lbl">Sketchbook</span></button>
-        <button class="item" data-k="swatch" style="left:30%;top:86%" aria-label="Colour first"><span class="lbl">Colour first</span></button>
-        <button class="item" data-k="mail" style="left:43%;top:93%" aria-label="Say hello"><span class="lbl">Say hello</span></button>
-        <button class="item" data-k="sun" style="left:95%;top:86%" aria-label="Why 3085"><span class="lbl">Why 3085</span></button>
-        <button class="item" data-k="iced" style="left:77%;top:56%" aria-label="Iced coffee"><span class="lbl">Second coffee</span></button>
+        <button class="item" data-k="laptop" style="left:45%;top:62%" aria-label="How I work"><span class="lbl">How I work</span></button>
+        <button class="item" data-k="coffee" style="left:18%;top:82%" aria-label="On my shelf"><span class="lbl">On my shelf</span></button>
+        <button class="item" data-k="sketch" style="left:11%;top:63%" aria-label="Pens ready"><span class="lbl">Pens ready</span></button>
+        <button class="item" data-k="swatch" style="left:53%;top:91%" aria-label="Colour first"><span class="lbl">Colour first</span></button>
+        <button class="item" data-k="mail" style="left:73%;top:89%" aria-label="Say hello"><span class="lbl">Say hello</span></button>
+        <button class="item" data-k="sun" style="left:89%;top:72%" aria-label="Why 3085"><span class="lbl">Why 3085</span></button>
+        <button class="item" data-k="iced" style="left:75%;top:70%" aria-label="Iced coffee"><span class="lbl">Second coffee</span></button>
       </div>
     </div>
 
@@ -394,24 +394,23 @@ footer{font-size:15px}
    {title:"Haldi invite", img:"work/haldi-invite.jpg"}
    Leave img empty ("") to show the placeholder design. */
 const FOLDERS=[
- {name:"Invitations",kind:"invite",cover:"sun",c:"#6B0B0C",fc:"#FAE7BB",blurb:"Birthdays, jubilees, poojas, openings and every celebration in between.",items:[{title:"Golden jubilee, Deepak & Lata",img:"work/golden-jubilee.webp"},{title:"Kunal & Simran pre-reception",img:"work/pre-reception.webp"},{title:"Ganesh Chaturthi puja invite",img:"work/ganesh-chaturthi.webp"},{title:"Tia's 20th birthday",img:"work/purple-cream-birthday.webp"},{title:"Katie's 20th birthday",img:"work/katies-birthday.webp"},{title:"Luke's birthday party",img:"work/lukes-birthday.webp"},{title:"Anna's half-birthday",img:"work/photo-collage.webp"},{title:"Aman's 2nd birthday",img:"work/food-truck-flyer.webp"},{title:"Kevin's superhero birthday bash",img:"work/agastya-1.webp"},{title:"Ben is turning 5",img:"work/agastya-2.webp"},{title:"Delta Real Estate office opening",img:"work/delta-real-estate.webp"}]},
+ {name:"Invitations",kind:"invite",cover:"sun",c:"#6B0B0C",fc:"#FAE7BB",blurb:"Birthdays, jubilees, poojas, openings and every celebration in between.",items:[{title:"Golden jubilee, Deepak & Lata",img:"work/golden-jubilee.webp"},{title:"Kunal & Simran pre-reception",img:"work/pre-reception.webp"},{title:"Ganesh Chaturthi puja invite",img:"work/ganesh-chaturthi.webp"},{title:"Tia's 20th birthday",img:"work/purple-cream-birthday.webp"},{title:"Katie's 20th birthday",img:"work/katies-birthday.webp"},{title:"Luke's birthday party",img:"work/lukes-birthday.webp"},{title:"Anna's half-birthday",img:"work/photo-collage.webp"},{title:"Aman's 2nd birthday",img:"work/food-truck-flyer.webp"},{title:"Kevin's superhero birthday bash",img:"work/agastya-1.webp"},{title:"Ben is turning 5",img:"work/agastya-2.webp"},{title:"Delta Real Estate office opening",img:"work/delta-real-estate.webp"},{title:"Caroline's Christmas dinner",img:"work/caroline-christmas-dinner.webp"}]},
  {name:"Logos",kind:"logo",cover:"spots",c:"#3E0607",fc:"#FAE7BB",blurb:"Marks, monograms and wordmarks for small brands and big days.",items:[{title:"Rick & Daisy wedding monogram",img:"work/rick-daisy.webp"},{title:"Nail studio logo",img:"work/nail-studio.webp"},{title:"3085 designs",img:"work/3085-designs.webp"},{title:"R & D floral monogram",img:"work/rd-monogram.webp"},{title:"Mangaldeep Enterprise",img:"work/mangaldeep.webp"},{title:"Brew Coffeeworks",img:"work/brew-coffeeworks.webp"},{title:"Anamika Rai monogram",img:"work/anamika-rai.webp"},{title:"RG, web developer",img:"work/rg-web-developer.webp"}]},
  {name:"Wedding stationery",kind:"invite",cover:"tiles",c:"#4E0809",fc:"#FAE7BB",blurb:"Full wedding suites, from the save the date to the thank-you card.",items:[
   {title:"Wedding card suite",img:""},{title:"Haldi invite",img:""},{title:"Mehendi e-invite",img:""},{title:"Sangeet invite",img:""},{title:"Welcome sign",img:""},{title:"Dinner menu",img:""},{title:"Thank-you card",img:""}]},
- {name:"Business stationery",kind:"card",cover:"stripes",c:"#8A1515",fc:"#FAE7BB",blurb:"Business cards, letterheads, menus and packaging that look like you.",items:[
-  {title:"Business card",img:""},{title:"Letterhead",img:""},{title:"Menu card",img:""},{title:"Thank-you card",img:""},{title:"Packaging label",img:""}]},
+ {name:"Business stationery",kind:"card",cover:"stripes",c:"#8A1515",fc:"#FAE7BB",blurb:"Business cards, letterheads, menus and packaging that look like you.",items:[{title:"Merry Christmas card, The Kapoors",img:"work/kapoors-merry-christmas.webp"}]},
  {name:"Custom",kind:"custom",cover:"star",c:"#A8CBDD",blurb:"Birthday cards, easel boards, announcements and anything else you dream up.",items:[
-  {title:"Birthday card, Rohan's 28th",img:"work/rohan-birthday-card.webp"},{title:"Easel board, introducing Yash",img:"work/yash-easel-board.webp"},{title:"Announcement, welcome baby brother",img:"work/baby-brother-announcement.webp"}]}
+  {title:"Birthday card, Rohan's 28th",img:"work/rohan-birthday-card.webp"},{title:"Easel board, introducing Yash",img:"work/yash-easel-board.webp"},{title:"Announcement, welcome baby brother",img:"work/baby-brother-announcement.webp"},{title:"Merry Christmas card, The Kapoors",img:"work/kapoors-merry-christmas.webp"}]}
 ];
 
 /* ============ ABOUT NOTES ============ */
 const NOTES={
  hello:{k:"Hi, I'm Siya",h:"The designer behind 3085",b:"<p>I design invitations, cards, wedding stationery, wardrobe planners and logos that feel like the people they're made for. Warm, considered and a little bit playful.</p><p>Tap the red dots on the picture, or the buttons below, to see how my brain works.</p>"},
  laptop:{k:"How I work",h:"From chat to doorstep",b:"<ol><li>We talk: the occasion, the people and the feeling you want guests to have.</li><li>I build a moodboard and a palette just for you.</li><li>You get first drafts to react to.</li><li>We refine together until it feels right.</li><li>Final files, print-ready and phone-ready.</li></ol>"},
- coffee:{k:"Coffee first",h:"Fuelled by coffee",b:"<p>Most of my best ideas show up somewhere between the first sip and the last. If a message from me starts with \"okay, hear me out\", there was coffee involved.</p>"},
- sketch:{k:"Sketchbook",h:"Pencil before pixels",b:"<p>Every design starts as messy thumbnails on paper. It's the fastest way to try ten layouts before falling for one.</p>"},
+ coffee:{k:"On my shelf",h:"Graphic design, invitations, creative direction",b:"<p>The three books that never leave my desk. Good design is learned, borrowed and practised every single day.</p>"},
+ sketch:{k:"Pens ready",h:"Pencil before pixels",b:"<p>Every design starts as messy thumbnails on paper. It's the fastest way to try ten layouts before falling for one.</p>"},
  swatch:{k:"Colour first",h:"Your story, in colour",b:"<p>I build each palette from your world: the season, the venue, the outfits, even the flowers on the table. Type and layout come after the colours feel right.</p>"},
- sun:{k:"Why 3085",h:"Every project gets a binder",b:"<p>Invites, designs, clients: everything lives in its own neatly labelled file, and 3085 is the one with the heart on it. The four-point star in my logo is the small bit of magic I try to tuck into every design.</p>"},
+ sun:{k:"Why 3085",h:"The name on every desk card",b:"<p>3085 is the little studio behind every design, and the four-point star is its spark. You'll find it on my mug, my desk card and the corner of every file.</p>"},
  iced:{k:"Second coffee",h:"Iced, with a bow on top",b:"<p>Hot coffee for the first sketch, iced coffee for the final polish. Both are mandatory.</p>"},
  mail:{k:"Say hello",h:"Got an occasion coming up?",b:"<p>Tell me the date and the vibe and I'll take it from there.</p><p><a class=\"pill\" href=\"#contact\">Get in touch</a></p>"}
 };
@@ -571,7 +570,7 @@ dlg.addEventListener("keydown",e=>{if(!view.classList.contains("on"))return;if(e
 
 /* ---------- about ---------- */
 const note=$("#note"),items=[...document.querySelectorAll("#poster .item")],pop=$("#pop"),hsw=document.querySelector(".hsw");
-const order=["laptop","coffee","sketch","swatch","sun","iced","mail"],names={laptop:"How I work",coffee:"Coffee",sketch:"Sketchbook",swatch:"Colour",sun:"Why 3085",iced:"Iced coffee",mail:"Say hello"};
+const order=["laptop","coffee","sketch","swatch","sun","iced","mail"],names={laptop:"How I work",coffee:"Bookshelf",sketch:"Pens",swatch:"Colour",sun:"Why 3085",iced:"Iced coffee",mail:"Say hello"};
 const H0=NOTES.hello;
 note.innerHTML=`<p class="k">${H0.k}</p><h3>${H0.h}</h3>${H0.b}<div class="tap">${order.map(o=>`<button data-k="${o}">${names[o]}</button>`).join("")}</div>`;
 let openK=null;
