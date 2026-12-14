@@ -180,7 +180,7 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .fdots{display:flex;gap:9px}
 .fdots button{width:12px;height:12px;border-radius:50%;border:1.5px solid currentColor;background:transparent;padding:0;cursor:pointer;transition:transform .25s,background .25s}
 .fdots button.on{background:currentColor;transform:scale(1.2)}
-@media(max-width:700px){.car{top:41%}.cf{--cw:min(52vw,26svh*1.33)}.finfo{left:0;right:0;top:auto;bottom:150px;transform:none;max-width:none;text-align:center;padding:0 20px}.fnav{right:auto;left:50%;top:auto;bottom:96px;transform:translateX(-50%);flex-direction:row}.fnav .fdots{flex-direction:row}.finfo span{font-size:14px;display:block;max-width:34ch;margin:0 auto}.fbig{top:40%}}
+@media(max-width:700px){.car{top:37%}.cf{--cw:min(58vw,28svh*1.33)}.cf .cap{display:none}.finfo em{display:none}.fa{width:40px;height:40px;font-size:17px}.finfo b{font-size:24px}.finfo{left:0;right:0;top:auto;bottom:150px;transform:none;max-width:none;text-align:center;padding:0 20px}.fnav{right:auto;left:50%;top:auto;bottom:96px;transform:translateX(-50%);flex-direction:row}.fnav .fdots{flex-direction:row}.finfo span{font-size:14px;display:block;max-width:34ch;margin:0 auto}.fbig{top:40%}}
 @media(prefers-reduced-motion:reduce){.cf{transition:none}}
 .folder{position:relative;border:0;background:none;padding:0;text-align:left;display:block;width:100%}
 .folder svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 14px 14px #3E060726)}
@@ -616,12 +616,12 @@ const goTo=k=>{sGo=Math.max(0,Math.min(N-1,k));if(reduce){sNow=sGo;wFrame()}else
 function tick(){const d=sGo-sNow;sNow=Math.abs(d)<.002?sGo:sNow+Math.sign(d)*Math.min(Math.abs(d)*.07+.004,.045);wFrame();raf=sNow===sGo?0:requestAnimationFrame(tick)}
 function wFrame(){
   const s=sNow;
-  const cw=cfs[0].offsetWidth,gap=cw*.6+18;
-  cfs.forEach((el,i)=>{const d=i-s,a=Math.abs(d),sc=a<1?1-a*.5:Math.max(.3,.5-(a-1)*.2);
+  const ph=innerWidth<700,cw=cfs[0].offsetWidth,gap=ph?cw*.56:cw*.6+18,sm=ph?.36:.5;
+  cfs.forEach((el,i)=>{const d=i-s,a=Math.abs(d),sc=a<1?1-a*(1-sm):Math.max(.25,sm-(a-1)*.2);
     const y=Math.sign(d)*(a<1?a*gap:gap+(a-1)*gap*.45);
     const spin=a<1?d*180*(1-a)*a*2+d*22:Math.sign(d)*22;
     el.style.transform=`translate(-50%,-50%) translateY(${y.toFixed(1)}px) rotateX(${spin.toFixed(1)}deg) scale(${sc.toFixed(3)})`;
-    el.style.opacity=(a<1?1-a*.55:a>1.6?0:.45*(1.6-a)/.6).toFixed(3);el.style.zIndex=String(100-Math.round(a*10));
+    const so=ph?.3:.45;el.style.opacity=(a<1?1-a*(1-so):a>1.6?0:so*(1.6-a)/.6).toFixed(3);el.style.zIndex=String(100-Math.round(a*10));
     el.querySelector(".cap").style.opacity=a<.5?1:.75;el.tabIndex=a>2.3?-1:0;
     el.setAttribute("aria-label",Math.round(sGo)===i?`Open ${FOLDERS[i].name}`:`Show ${FOLDERS[i].name}`)});
   const i=Math.min(N-2,Math.floor(s)),f=s-i,t=f*f*(3-2*f);fcur=Math.round(sGo);
