@@ -177,6 +177,7 @@ dialog[open]{animation:pop .35s cubic-bezier(.3,1.3,.5,1)}
 .ph-planner::before{inset:10%;border:0;background:linear-gradient(currentColor,currentColor) 0 14%/100% 1px no-repeat,repeating-linear-gradient(90deg,transparent 0 calc(33% - 1px),currentColor 0 33%),repeating-linear-gradient(transparent 0 11cqw,currentColor 0 calc(11cqw + 1px));opacity:.35}
 .ph-planner i{position:absolute;top:9%;font-size:12cqw}
 .ph-logo{aspect-ratio:1;width:66%}
+dialog[data-kind="logo"] .frame{aspect-ratio:1}
 .ph-logo::before{inset:14%;border-radius:50%;border-width:2px}
 .ph-card{aspect-ratio:7/5;width:78%;background:linear-gradient(90deg,#fff 50%,#FDF1D6 0)}
 .ph-card::before{inset:0 50% 0 auto;border:0;border-right:1px dashed currentColor}
@@ -393,8 +394,7 @@ footer{font-size:15px}
    Leave img empty ("") to show the placeholder design. */
 const FOLDERS=[
  {name:"Invitations",kind:"invite",cover:"sun",c:"#6B0B0C",fc:"#FAE7BB",blurb:"Birthdays, jubilees, poojas, openings and every celebration in between.",items:[{title:"Golden jubilee, Deepak & Lata",img:"work/golden-jubilee.webp"},{title:"Kunal & Simran pre-reception",img:"work/pre-reception.webp"},{title:"Ganesh Chaturthi puja invite",img:"work/ganesh-chaturthi.webp"},{title:"Tia's 20th birthday",img:"work/purple-cream-birthday.webp"},{title:"Katie's 20th birthday",img:"work/katies-birthday.webp"},{title:"Luke's birthday party",img:"work/lukes-birthday.webp"},{title:"Anna's half-birthday",img:"work/photo-collage.webp"},{title:"Aman's 2nd birthday",img:"work/food-truck-flyer.webp"},{title:"Kevin's superhero birthday bash",img:"work/agastya-1.webp"},{title:"Ben is turning 5",img:"work/agastya-2.webp"},{title:"Delta Real Estate office opening",img:"work/delta-real-estate.webp"}]},
- {name:"Logos",kind:"logo",cover:"spots",c:"#3E0607",fc:"#FAE7BB",blurb:"Marks, monograms and wordmarks for small brands and big days.",items:[
-  {title:"Bakery monogram",img:""},{title:"Boutique wordmark",img:""},{title:"Wedding monogram",img:""},{title:"Café badge",img:""},{title:"Studio logo",img:""}]},
+ {name:"Logos",kind:"logo",cover:"spots",c:"#3E0607",fc:"#FAE7BB",blurb:"Marks, monograms and wordmarks for small brands and big days.",items:[{title:"Rick & Daisy wedding monogram",img:"work/rick-daisy.webp"},{title:"Nail studio logo",img:"work/nail-studio.webp"},{title:"3085 designs",img:"work/3085-designs.webp"},{title:"R & D floral monogram",img:"work/rd-monogram.webp"},{title:"Mangaldeep Enterprise",img:"work/mangaldeep.webp"},{title:"Brew Coffeeworks",img:"work/brew-coffeeworks.webp"},{title:"Anamika Rai monogram",img:"work/anamika-rai.webp"},{title:"RG, web developer",img:"work/rg-web-developer.webp"}]},
  {name:"Wedding stationery",kind:"invite",cover:"tiles",c:"#4E0809",fc:"#FAE7BB",blurb:"Full wedding suites, from the save the date to the thank-you card.",items:[
   {title:"Wedding card suite",img:""},{title:"Haldi invite",img:""},{title:"Mehendi e-invite",img:""},{title:"Sangeet invite",img:""},{title:"Welcome sign",img:""},{title:"Dinner menu",img:""},{title:"Thank-you card",img:""}]},
  {name:"Business stationery",kind:"card",cover:"stripes",c:"#8A1515",fc:"#FAE7BB",blurb:"Business cards, letterheads, menus and packaging that look like you.",items:[
@@ -554,6 +554,7 @@ function openFolder(i){
   cur=FOLDERS[i];view.classList.remove("on");
   $("#dh").style.setProperty("--c",cur.c);$("#dh").style.color=cur.fc||"";
   $("#dlgT").textContent=cur.name;$("#dlgP").textContent=cur.blurb;
+  document.querySelector("dialog").dataset.kind=cur.kind;
   $("#samples").innerHTML=cur.items.map((it,k)=>`<button class="samp" data-k="${k}"><div class="frame">${art(cur,it)}</div><b>${esc(it.title)}</b></button>`).join("");
   $("#phNote").style.display=cur.items.some(it=>!it.img)?"":"none";
   dlg.showModal();dlg.scrollTop=0;
