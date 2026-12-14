@@ -144,6 +144,7 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .cur{position:absolute;left:0;top:0;width:2.1cqw;z-index:9;transition:transform .55s cubic-bezier(.45,.05,.25,1);will-change:transform;filter:drop-shadow(0 .15cqw .2cqw #0004)}
 .cur.click{animation:clk .25s}
 @keyframes clk{50%{scale:.8}}
+#studio .tl2{margin:clamp(26px,4vw,44px) auto 0;max-width:30ch;font:700 clamp(24px,2.6vw,36px)/1.25 "Dancing Script",cursive;color:var(--red)}
 #studio .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:clamp(28px,4vw,44px)}
 @media(max-width:600px){#front .s3{display:none}}
 /* invite artboard (shared by screen and product) */
@@ -348,6 +349,7 @@ footer{font-size:15px}
 <section id="studio">
   <h2 class="sr">Beautifully designed, thoughtfully created</h2>
   <img class="hl" src="headline.webp" alt="" width="1400" height="309">
+  <p class="tl">You dream it up. I bring it to life.</p>
   <div class="laptop" aria-label="Time-lapse of an invitation being designed" role="img">
     <div class="lid"><div class="scr" id="scr">
       <div class="app-top"><i></i><i></i><i></i><span class="fn">Our Son-shine is here · <b>naming ceremony invite</b></span><span class="ex" id="exBtn">Export</span></div>
@@ -368,6 +370,7 @@ footer{font-size:15px}
     </div></div>
     <div class="base"></div>
   </div>
+  <p class="tl2">Your story, my pencil, and a design you'll want to keep forever.</p>
   <div class="btns"><a class="pill" href="#work">See my work</a><a class="pill ghost" href="#contact">Let's talk</a></div>
 </section>
 <section id="work">
@@ -464,13 +467,13 @@ const FOLDERS=[
 
 /* ============ ABOUT NOTES ============ */
 const NOTES={
- hello:{k:"Hi, I'm Siya",h:"The designer behind 3085",b:"<p>I design invitations, cards, wedding stationery, wardrobe planners and logos that feel like the people they're made for. Warm, considered and a little bit playful.</p><p>Tap the red dots on the picture, or the buttons below, to see how my brain works.</p>"},
+ hello:{k:"Hi, I'm Siya",h:"Artist at heart, designer by choice",b:"<p>Paint on my fingers, a sketchbook in my bag and an iced coffee within reach, always. I paint, draw, craft and cook, and 3085 is where all of it comes together.</p><p>I'm a listener first. Tell me about your people and your plans, and I'll turn them into something you'll want to keep, with a little sunflower-yellow optimism in every one.</p><p>Tap the dots on the picture to see what's on my desk.</p>"},
  laptop:{k:"How I work",h:"From chat to doorstep",b:"<ol><li>We talk: the occasion, the people and the feeling you want guests to have.</li><li>I build a moodboard and a palette just for you.</li><li>You get first drafts to react to.</li><li>We refine together until it feels right.</li><li>Final files, print-ready and phone-ready.</li></ol>"},
  coffee:{k:"On my shelf",h:"Graphic design, invitations, creative direction",b:"<p>The three books that never leave my desk. Good design is learned, borrowed and practised every single day.</p>"},
  sketch:{k:"Pens ready",h:"Pencil before pixels",b:"<p>Every design starts as messy thumbnails on paper. It's the fastest way to try ten layouts before falling for one.</p>"},
  swatch:{k:"Colour first",h:"Your story, in colour",b:"<p>I build each palette from your world: the season, the venue, the outfits, even the flowers on the table. Type and layout come after the colours feel right.</p>"},
  sun:{k:"Why 3085",h:"The name on every desk card",b:"<p>3085 is the little studio behind every design, and the four-point star is its spark. You'll find it on my mug, my desk card and the corner of every file.</p>"},
- iced:{k:"Coffee",h:"Iced, with a bow on top",b:"<p>Hot coffee for the first sketch, iced coffee for the final polish. Both are mandatory.</p>"},
+ iced:{k:"Coffee",h:"Iced. Always iced.",b:"<p>There's no hot coffee on this desk, only iced, and usually a second one by the final round of edits. It's the official fuel of every 3085 project.</p>"},
  mail:{k:"Say hello",h:"Got an occasion coming up?",b:"<p>Tell me the date and the vibe and I'll take it from there.</p><p><a class=\"pill\" href=\"#contact\">Get in touch</a></p>"}
 };
 const THOUGHTS=["What story should this design tell?","Colour first, then type, then the tiny details.","Would I keep this on my fridge?","Make it feel like them, not like a template.","One more coffee, one more idea.","Elegant, but with a wink."];
