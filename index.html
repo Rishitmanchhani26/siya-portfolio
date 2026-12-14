@@ -112,10 +112,10 @@ nav .links a.pill{padding:11px 20px;color:#FAE7BB;font-size:17px}
 .sec-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:clamp(28px,4vw,48px)}
 .sec-h h2{font-size:clamp(34px,4.6vw,56px)}
 .sec-h p{max-width:46ch;margin:0;color:var(--soft)}
-#work{position:relative;height:620vh;background:#6B0B0C}
+#work{position:relative;height:440vh;background:#6B0B0C}
 .fstage{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--fbg,#6DA5C2);color:var(--fink,#FAE7BB)}
 .fbig{position:absolute;left:0;right:0;top:50%;height:1em;margin-top:-.5em;font:400 clamp(90px,21vw,330px)/1 var(--fat);text-align:center;white-space:nowrap;pointer-events:none;overflow:hidden}
-.fbig span{position:absolute;left:0;right:0;top:0;color:var(--fword,#ffffff33);will-change:transform,opacity}
+.fbig span{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;color:var(--fword,#ffffff33);will-change:transform,opacity}
 .fhead{position:absolute;left:max(5vw,16px);top:clamp(96px,13vh,124px);z-index:3}
 .fhead .sc{font:700 clamp(22px,2.2vw,30px)/1 "Dancing Script",cursive;color:inherit;opacity:.9}
 .fhead h2{margin:2px 0 0;font:400 clamp(36px,4vw,56px)/1 var(--fat);font-style:normal;color:inherit;letter-spacing:-.01em}
@@ -369,7 +369,7 @@ footer{font-size:15px}
       <h3>Tell me about your occasion</h3>
       <label for="fName">Your name<input id="fName" required autocomplete="name"></label>
       <div class="row2">
-        <label for="fType">What do you need?<select id="fType"><option>Invitation</option><option>Wedding stationery</option><option>Wardrobe planner</option><option>Logo</option><option>Cards</option><option>Something custom</option></select></label>
+        <label for="fType">What do you need?<select id="fType"><option>Invitation</option><option>Wedding stationery</option><option>Logo</option><option>Business stationery</option><option>Something custom</option></select></label>
         <label for="fDate">Event date<input id="fDate" type="date"></label>
       </div>
       <label for="fMsg">A little about it<textarea id="fMsg" rows="3" placeholder="Colours you love, the vibe, how many guests"></textarea></label>
@@ -392,18 +392,13 @@ footer{font-size:15px}
    {title:"Haldi invite", img:"work/haldi-invite.jpg"}
    Leave img empty ("") to show the placeholder design. */
 const FOLDERS=[
- {name:"Invitations",kind:"invite",cover:"sun",c:"#6B0B0C",fc:"#FAE7BB",blurb:"Birthdays, baby showers, housewarmings and every party in between.",items:[
-  {title:"Sunflower birthday invite",img:""},{title:"Baby shower e-invite",img:""},{title:"Housewarming invite",img:""},{title:"Engagement save the date",img:""},{title:"Kids' party invite",img:""},{title:"Anniversary dinner invite",img:""}]},
- {name:"Wedding stationery",kind:"invite",cover:"tiles",c:"#4E0809",fc:"#FAE7BB",blurb:"Full wedding suites, from the save the date to the thank-you card.",items:[
-  {title:"Wedding card suite",img:""},{title:"Haldi invite",img:""},{title:"Mehendi e-invite",img:""},{title:"Sangeet invite",img:""},{title:"Welcome sign",img:""},{title:"Dinner menu",img:""},{title:"Thank-you card",img:""},{title:"Guest itinerary",img:""}]},
- {name:"Wardrobe planners",kind:"planner",cover:"gingham",c:"#6DA5C2",blurb:"Function-by-function outfit planning for brides, grooms and families.",items:[
-  {title:"Bridal wardrobe planner",img:""},{title:"Function-wise outfit planner",img:""},{title:"Trousseau checklist",img:""},{title:"Honeymoon packing planner",img:""}]},
+ {name:"Invitations",kind:"invite",cover:"sun",c:"#6B0B0C",fc:"#FAE7BB",blurb:"Birthdays, jubilees, poojas, openings and every celebration in between.",items:[{title:"Golden jubilee, Deepak & Lata",img:"work/golden-jubilee.webp"},{title:"Kunal & Simran pre-reception",img:"work/pre-reception.webp"},{title:"Ganesh Chaturthi puja invite",img:"work/ganesh-chaturthi.webp"},{title:"Tia's 20th birthday",img:"work/purple-cream-birthday.webp"},{title:"Katie's 20th birthday",img:"work/katies-birthday.webp"},{title:"Luke's birthday party",img:"work/lukes-birthday.webp"},{title:"Anna's half-birthday",img:"work/photo-collage.webp"},{title:"Aman's 2nd birthday",img:"work/food-truck-flyer.webp"},{title:"Kevin's superhero birthday bash",img:"work/agastya-1.webp"},{title:"Ben is turning 5",img:"work/agastya-2.webp"},{title:"Delta Real Estate office opening",img:"work/delta-real-estate.webp"}]},
  {name:"Logos",kind:"logo",cover:"spots",c:"#3E0607",fc:"#FAE7BB",blurb:"Marks, monograms and wordmarks for small brands and big days.",items:[
   {title:"Bakery monogram",img:""},{title:"Boutique wordmark",img:""},{title:"Wedding monogram",img:""},{title:"Café badge",img:""},{title:"Studio logo",img:""}]},
- {name:"Cards",kind:"card",cover:"stripes",c:"#8A1515",fc:"#FAE7BB",blurb:"Greeting cards, thank-you notes and business cards.",items:[
-  {title:"Birthday card",img:""},{title:"Thank-you note",img:""},{title:"Festive greeting",img:""},{title:"Business card",img:""}]},
- {name:"Custom designs",kind:"custom",cover:"star",c:"#A8CBDD",blurb:"Social posts, gift tags, signage and anything else you dream up.",items:[
-  {title:"Social media post",img:""},{title:"Gift tags",img:""},{title:"Event signage",img:""},{title:"Hamper card",img:""}]}
+ {name:"Wedding stationery",kind:"invite",cover:"tiles",c:"#4E0809",fc:"#FAE7BB",blurb:"Full wedding suites, from the save the date to the thank-you card.",items:[
+  {title:"Wedding card suite",img:""},{title:"Haldi invite",img:""},{title:"Mehendi e-invite",img:""},{title:"Sangeet invite",img:""},{title:"Welcome sign",img:""},{title:"Dinner menu",img:""},{title:"Thank-you card",img:""}]},
+ {name:"Business stationery",kind:"card",cover:"stripes",c:"#8A1515",fc:"#FAE7BB",blurb:"Business cards, letterheads, menus and packaging that look like you.",items:[
+  {title:"Business card",img:""},{title:"Letterhead",img:""},{title:"Menu card",img:""},{title:"Thank-you card",img:""},{title:"Packaging label",img:""}]}
 ];
 
 /* ============ ABOUT NOTES ============ */
@@ -527,7 +522,7 @@ const folderSVG=(f,i,k=i)=>{
   </svg>`;
 };
 /* flavour spin: one folder at a time, each scroll spins it into the next */
-const LOOK=[{bg:"#6DA5C2",ink:"#FAE7BB",word:"#ffffff38",w:"INVITES"},{bg:"#FAE7BB",ink:"#6B0B0C",word:"#6B0B0C1f",w:"WEDDING"},{bg:"#6B0B0C",ink:"#FAE7BB",word:"#ffffff22",w:"PLANNERS"},{bg:"#CDE2EE",ink:"#3E0607",word:"#3E06071c",w:"LOGOS"},{bg:"#E5B55F",ink:"#4E0809",word:"#ffffff40",w:"CARDS"},{bg:"#4E0809",ink:"#FAE7BB",word:"#ffffff1f",w:"CUSTOM"}];
+const LOOK=[{bg:"#6DA5C2",ink:"#FAE7BB",word:"#ffffff38",w:"INVITATIONS"},{bg:"#FAE7BB",ink:"#6B0B0C",word:"#6B0B0C1f",w:"LOGOS"},{bg:"#6B0B0C",ink:"#FAE7BB",word:"#ffffff22",w:"WEDDING"},{bg:"#CDE2EE",ink:"#6B0B0C",word:"#6B0B0C1c",w:"BUSINESS"}];
 const work=$("#work"),fstage=$("#fstage"),fspin=$("#fspin"),fw0=$("#fw0"),fw1=$("#fw1"),finfo=$("#finfo"),fnum=$("#fnum"),fdots=$("#fdots"),N=FOLDERS.length;
 const covers=FOLDERS.map((f,i)=>folderSVG(f,i,"s"+i));
 fdots.innerHTML=FOLDERS.map((f,i)=>`<button type="button" aria-label="${esc(f.name)}"></button>`).join("");
@@ -546,7 +541,7 @@ function wFrame(){
   fspin.style.transform=`translateY(${(-lift*6).toFixed(2)}%) rotateY(${ang.toFixed(1)}deg) rotateZ(${(lift*-8).toFixed(2)}deg) scale(${(1-lift*.12).toFixed(3)})`;
   const A=LOOK[i],B=LOOK[i+1]||A;
   fstage.style.setProperty("--fbg",mix(A.bg,B.bg,t));fstage.style.color=t<.5?A.ink:B.ink;
-  fw0.textContent=A.w;fw1.textContent=B.w;fw0.style.color=A.word;fw1.style.color=B.word;
+  const fz=w=>`min(1em,${(92/(w.length*.8)).toFixed(2)}vw)`;if(fw0.textContent!==A.w){fw0.textContent=A.w;fw0.style.fontSize=fz(A.w)}if(fw1.textContent!==B.w){fw1.textContent=B.w;fw1.style.fontSize=fz(B.w)}fw0.style.color=A.word;fw1.style.color=B.word;
   fw0.style.transform=`translateY(${(-t*110).toFixed(1)}%)`;fw0.style.opacity=(1-t).toFixed(3);
   fw1.style.transform=`translateY(${((1-t)*110).toFixed(1)}%)`;fw1.style.opacity=t.toFixed(3);
 }
