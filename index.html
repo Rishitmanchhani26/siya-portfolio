@@ -85,8 +85,7 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 @keyframes beam{0%{left:calc(var(--x0) - 4%);opacity:0}8%{left:var(--x0);opacity:1}12%{left:var(--x0)}40%{left:calc(var(--x0) + var(--w))}52%{left:calc(var(--x0) + var(--w));opacity:1}62%,100%{left:calc(var(--x0) + var(--w) + 3%);opacity:0}}
 @media(prefers-reduced-motion:reduce){#front .selb{width:var(--w)}#front .dot{transform:translate(-50%,-50%) scale(1)}#front .dot.d2{left:calc(var(--x0) + var(--w))}}
 
-#front .by{margin:clamp(10px,2vw,22px) 0 0;font:400 clamp(22px,2.6vw,36px)/1.1 "DM Serif Display",serif;color:var(--red);letter-spacing:.04em;opacity:0;transform:translateY(12px);transition:opacity .9s ease,transform .9s cubic-bezier(.3,1.3,.5,1)}
-#front .by i{font-style:italic;color:var(--blue);margin-right:.25em;font-size:.8em}
+#front .by{margin:clamp(30px,5vw,60px) 0 0;font:500 clamp(13px,1.3vw,17px)/1 "Jost",sans-serif;letter-spacing:.42em;text-transform:uppercase;color:var(--red);opacity:0;transform:translateY(12px);transition:opacity .9s ease,transform .9s cubic-bezier(.3,1.3,.5,1)}
 #front .by.on{opacity:1;transform:none}
 #front .tag{margin:clamp(18px,3vw,34px) 0 0;font:400 clamp(17px,2vw,26px)/1.3 "DM Serif Display",serif;color:var(--blue);letter-spacing:.01em}
 #front .tag b{font-weight:400;color:#E5B55F;margin:0 .55em}
@@ -147,7 +146,7 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .cur{position:absolute;left:0;top:0;width:2.1cqw;z-index:9;transition:transform .55s cubic-bezier(.45,.05,.25,1);will-change:transform;filter:drop-shadow(0 .15cqw .2cqw #0004)}
 .cur.click{animation:clk .25s}
 @keyframes clk{50%{scale:.8}}
-#studio .tl2{margin:clamp(26px,4vw,44px) auto 0;max-width:24ch;font:italic 400 clamp(26px,3vw,42px)/1.2 "IM Fell Double Pica",serif;color:var(--red)}
+#studio .tl2{margin:clamp(26px,4vw,44px) auto 0;max-width:24ch;font:italic 700 clamp(30px,3.6vw,50px)/1.15 "Lobster Two",cursive;color:var(--red)}
 #studio .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:clamp(28px,4vw,44px)}
 @media(max-width:600px){#front .s3{display:none}}
 /* invite artboard (shared by screen and product) */
@@ -159,7 +158,7 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .sec-h p{max-width:46ch;margin:0;color:var(--soft)}
 #work{position:relative;height:100svh;min-height:620px;background:#6DA5C2}
 .fstage{position:relative;height:100%;overflow:hidden;background:var(--fbg,#6DA5C2);color:var(--fink,#FAE7BB)}
-.fbig{position:absolute;left:0;right:0;top:44%;height:1em;margin-top:-.5em;font:400 clamp(90px,21vw,330px)/1 var(--fat);text-align:center;white-space:nowrap;pointer-events:none;overflow:hidden}
+.fbig{position:absolute;left:0;right:0;top:44%;height:1em;margin-top:-.5em;font:400 clamp(110px,26vw,420px)/1 var(--fat);text-align:center;white-space:nowrap;pointer-events:none;overflow:hidden}
 .fbig span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--fword,#ffffff33);will-change:transform,opacity}
 .fhead{position:absolute;left:max(5vw,16px);top:clamp(90px,12vh,120px);z-index:3}
 .fhead .sc{font:700 clamp(22px,2.2vw,30px)/1 "Dancing Script",cursive;opacity:.9}
@@ -312,7 +311,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--sun);outline:none}
 @media(max-width:420px){.row2{grid-template-columns:1fr}}
 .out{font:italic 500 17px var(--tag);color:var(--kraft);min-height:1.4em;margin:0}
 footer{background:var(--ink);color:var(--petal);padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;font:400 14px var(--caps)}
-footer .lg{height:38px}footer .logo{background:var(--bg);padding:8px 14px;border-radius:12px}
+footer .lg{height:44px}footer .logo{padding:4px 0}
 footer span:last-child{margin-left:auto}
 #contact,#contact h2,#contact h3,#contact .pill,#contact label,#contact input,#contact select,#contact textarea,#contact button,footer{font-family:"DM Serif Display",serif}
 .ct h2{font-style:normal;font-weight:400;letter-spacing:-.01em;line-height:1.05}
@@ -346,7 +345,7 @@ footer{font-size:15px}
       <span class="dot d1" aria-hidden="true"></span><span class="dot d2" aria-hidden="true"></span>
       <svg class="ibeam" viewBox="0 0 12 24" aria-hidden="true"><path d="M2 1.5c2 0 3 .8 4 2 1-1.2 2-2 4-2M2 22.5c2 0 3-.8 4-2 1 1.2 2 2 4 2M6 3.5v17M3.5 12h5" fill="none" stroke="#3E0607" stroke-width="1.4" stroke-linecap="round"/></svg>
     </div>
-    <p class="by" id="by"><i>by</i> Siya Kachhwani</p>
+    <p class="by" id="by">by Siya Kachhwani</p>
   </div>
   <div class="hint" id="hint">Scroll <span>↓</span></div>
 </section>
@@ -375,7 +374,7 @@ footer{font-size:15px}
     </div></div>
     <div class="base"></div>
   </div>
-  <p class="tl2">Every story deserves to be beautifully told.</p>
+  <p class="tl2">Made with love, meant to be kept.</p>
   <div class="btns"><a class="pill" href="#work">See my work</a><a class="pill ghost" href="#contact">Let's talk</a></div>
 </section>
 <section id="work">
@@ -449,7 +448,7 @@ footer{font-size:15px}
 </section>
 
 <footer>
-  <a class="logo" href="#front" aria-label="3085 designs"><img class="lg" src="logo.webp" alt="3085 designs" width="1100" height="345"></a>
+  <a class="logo" href="#front" aria-label="3085 designs"><img class="lg" src="logo-footer.webp" alt="3085 designs" width="1100" height="345"></a>
   <span>Beautifully designed, thoughtfully created</span>
   <span>© 2026 Siya Kachhwani</span>
 </footer>
@@ -605,7 +604,7 @@ const folderSVG=(f,i,k=i)=>{
   </svg>`;
 };
 /* spin carousel: folders in a row; scrolling spins the next one to the centre, neighbours stay visible */
-const LOOK=[{bg:"#6DA5C2",ink:"#FAE7BB",word:"#ffffff38",w:"INVITATIONS"},{bg:"#FAE7BB",ink:"#6B0B0C",word:"#6B0B0C1f",w:"LOGOS"},{bg:"#6B0B0C",ink:"#FAE7BB",word:"#ffffff22",w:"WEDDING"},{bg:"#CDE2EE",ink:"#6B0B0C",word:"#6B0B0C1c",w:"BUSINESS"},{bg:"#4E0809",ink:"#FAE7BB",word:"#ffffff1f",w:"CUSTOM"}];
+const LOOK=[{bg:"#6DA5C2",ink:"#FAE7BB",word:"#FAE7BB80",w:"INVITATIONS"},{bg:"#FAE7BB",ink:"#6B0B0C",word:"#6DA5C2a6",w:"LOGOS"},{bg:"#6B0B0C",ink:"#FAE7BB",word:"#FAE7BB55",w:"WEDDING"},{bg:"#CDE2EE",ink:"#6B0B0C",word:"#6B0B0C4d",w:"BUSINESS"},{bg:"#4E0809",ink:"#FAE7BB",word:"#6DA5C299",w:"CUSTOM"}];
 const work=$("#work"),fstage=$("#fstage"),car=$("#car"),fw0=$("#fw0"),fw1=$("#fw1"),finfo=$("#finfo"),fdots=$("#fdots"),N=FOLDERS.length;
 car.innerHTML=FOLDERS.map((f,i)=>`<button class="cf" type="button" data-i="${i}">${folderSVG(f,i,"c"+i)}<span class="cap">${esc(f.name)}</span></button>`).join("");
 const cfs=[...car.children];
@@ -617,18 +616,18 @@ function tick(){const d=sGo-sNow;sNow=Math.abs(d)<.002?sGo:sNow+d*.085;wFrame();
 function wFrame(){
   const s=sNow;
   const W=innerWidth,cw=cfs[0].offsetWidth,gap=W<600?W*.5:Math.min(W*.27,cw*1.05);
-  cfs.forEach((el,i)=>{const d=i-s,a=Math.abs(d),sc=a<1?1-a*.38:Math.max(.42,.62-(a-1)*.2);
+  cfs.forEach((el,i)=>{const d=i-s,a=Math.abs(d),sc=a<1?1-a*.5:Math.max(.32,.5-(a-1)*.18);
     const x=Math.sign(d)*(a<1?a*gap:gap+(a-1)*gap*.62);
     const spin=a<1?d*-180*(1-a)*a*2+d*-28:Math.sign(d)*-28;
     el.style.transform=`translate(-50%,-50%) translateX(${x.toFixed(1)}px) rotateY(${spin.toFixed(1)}deg) scale(${sc.toFixed(3)})`;
-    el.style.opacity=a>2.3?0:(a>1.6?(2.3-a)/.7:1).toFixed(3);el.style.zIndex=String(100-Math.round(a*10));
+    el.style.opacity=(a<1?1-a*.55:a>2.3?0:.45*(a>1.6?(2.3-a)/.7:1)).toFixed(3);el.style.zIndex=String(100-Math.round(a*10));
     el.querySelector(".cap").style.opacity=a<.5?1:.75;el.tabIndex=a>2.3?-1:0;
     el.setAttribute("aria-label",Math.round(sGo)===i?`Open ${FOLDERS[i].name}`:`Show ${FOLDERS[i].name}`)});
   const i=Math.min(N-2,Math.floor(s)),f=s-i,t=ease(cl((f-.25)/.5));fcur=Math.round(sGo);
   if(fcur!==shown){shown=fcur;const F=FOLDERS[fcur];finfo.innerHTML=`<b>${esc(F.name)}</b><span>${F.items.length} pieces. ${esc(F.blurb)}</span><em>Tap the folder to open it</em>`;[...fdots.children].forEach((d,k)=>d.classList.toggle("on",k===fcur));$("#fPrev").disabled=fcur===0;$("#fNext").disabled=fcur===N-1}
   const A=LOOK[i],B=LOOK[i+1]||A;
   fstage.style.setProperty("--fbg",mix(A.bg,B.bg,t));fstage.style.setProperty("--fink",t<.5?A.ink:B.ink);fstage.style.color=t<.5?A.ink:B.ink;
-  const fz=w=>`min(1em,${(92/(w.length*.8)).toFixed(2)}vw)`;
+  const fz=w=>`min(1em,${(96/(w.length*.7)).toFixed(2)}vw)`;
   if(fw0.textContent!==A.w){fw0.textContent=A.w;fw0.style.fontSize=fz(A.w)}if(fw1.textContent!==B.w){fw1.textContent=B.w;fw1.style.fontSize=fz(B.w)}
   fw0.style.color=A.word;fw1.style.color=B.word;
   fw0.style.transform=`translateY(${(-t*110).toFixed(1)}%)`;fw0.style.opacity=(1-t).toFixed(3);
