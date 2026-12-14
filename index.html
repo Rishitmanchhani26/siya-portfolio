@@ -162,7 +162,7 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .fbig span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--fword,#ffffff33);will-change:transform,opacity}
 .fhead{position:absolute;left:max(5vw,16px);top:clamp(90px,12vh,120px);z-index:3}
 .fhead .sc{font:700 clamp(22px,2.2vw,30px)/1 "Dancing Script",cursive;opacity:.9}
-.fhead h2{margin:2px 0 0;font:italic 700 clamp(44px,4.8vw,66px)/1 "Lobster Two",cursive;color:inherit;letter-spacing:0}
+.fhead h2{margin:2px 0 0;font:400 clamp(36px,4vw,56px)/1 var(--fat);font-style:normal;color:inherit;letter-spacing:-.01em}
 .car{position:absolute;left:0;right:0;top:50%;height:0;perspective:1400px}
 .cf{position:absolute;left:50%;top:0;width:var(--cw);border:0;background:none;padding:0;cursor:pointer;color:inherit;will-change:transform,opacity;transform-style:preserve-3d;--cw:min(380px,40vw,36svh*1.33)}
 .cf svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 26px 30px #3E060766)}
@@ -613,7 +613,7 @@ fdots.innerHTML=FOLDERS.map(f=>`<button type="button" aria-label="${esc(f.name)}
 const hex=h=>[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)),mix=(a,b,t)=>{const A=hex(a),B=hex(b);return`rgb(${A.map((v,k)=>Math.round(v+(B[k]-v)*t)).join(",")})`};
 let shown=-1,fcur=0,sNow=0,sGo=0,raf=0;
 const goTo=k=>{sGo=Math.max(0,Math.min(N-1,k));if(reduce){sNow=sGo;wFrame()}else if(!raf)raf=requestAnimationFrame(tick)};
-function tick(){const d=sGo-sNow;sNow=Math.abs(d)<.002?sGo:sNow+d*.085;wFrame();raf=sNow===sGo?0:requestAnimationFrame(tick)}
+function tick(){const d=sGo-sNow;sNow=Math.abs(d)<.002?sGo:sNow+Math.sign(d)*Math.min(Math.abs(d)*.07+.004,.045);wFrame();raf=sNow===sGo?0:requestAnimationFrame(tick)}
 function wFrame(){
   const s=sNow;
   const cw=cfs[0].offsetWidth,gap=cw*.6+18;
@@ -624,15 +624,16 @@ function wFrame(){
     el.style.opacity=(a<1?1-a*.55:a>1.6?0:.45*(1.6-a)/.6).toFixed(3);el.style.zIndex=String(100-Math.round(a*10));
     el.querySelector(".cap").style.opacity=a<.5?1:.75;el.tabIndex=a>2.3?-1:0;
     el.setAttribute("aria-label",Math.round(sGo)===i?`Open ${FOLDERS[i].name}`:`Show ${FOLDERS[i].name}`)});
-  const i=Math.min(N-2,Math.floor(s)),f=s-i,t=ease(cl((f-.25)/.5));fcur=Math.round(sGo);
+  const i=Math.min(N-2,Math.floor(s)),f=s-i,t=f*f*(3-2*f);fcur=Math.round(sGo);
   if(fcur!==shown){shown=fcur;const F=FOLDERS[fcur];finfo.innerHTML=`<b>${esc(F.name)}</b><span>${F.items.length} pieces. ${esc(F.blurb)}</span><em>Tap the folder to open it</em>`;[...fdots.children].forEach((d,k)=>d.classList.toggle("on",k===fcur));$("#fPrev").disabled=fcur===0;$("#fNext").disabled=fcur===N-1}
   const A=LOOK[i],B=LOOK[i+1]||A;
   fstage.style.setProperty("--fbg",mix(A.bg,B.bg,t));fstage.style.setProperty("--fink",t<.5?A.ink:B.ink);fstage.style.color=t<.5?A.ink:B.ink;
   const fz=w=>`min(1em,${(96/(w.length*.7)).toFixed(2)}vw)`;
   if(fw0.textContent!==A.w){fw0.textContent=A.w;fw0.style.fontSize=fz(A.w)}if(fw1.textContent!==B.w){fw1.textContent=B.w;fw1.style.fontSize=fz(B.w)}
   fw0.style.color=A.word;fw1.style.color=B.word;
-  fw0.style.transform=`translateY(${(-t*110).toFixed(1)}%)`;fw0.style.opacity=(1-t).toFixed(3);
-  fw1.style.transform=`translateY(${((1-t)*110).toFixed(1)}%)`;fw1.style.opacity=t.toFixed(3);
+  const o0=cl(1-t*1.6),o1=cl(t*1.6-.6);
+  fw0.style.transform=`scale(${(1+t*.06).toFixed(4)})`;fw0.style.opacity=o0.toFixed(3);fw0.style.filter=`blur(${(t*10).toFixed(1)}px)`;
+  fw1.style.transform=`scale(${(.94+t*.06).toFixed(4)})`;fw1.style.opacity=o1.toFixed(3);fw1.style.filter=`blur(${((1-t)*10).toFixed(1)}px)`;
 }
 car.addEventListener("click",e=>{const b=e.target.closest(".cf");if(!b)return;const k=+b.dataset.i;k===fcur?openFolder(k):goTo(k)});
 fdots.addEventListener("click",e=>{const b=e.target.closest("button");if(b)goTo([...fdots.children].indexOf(b))});
