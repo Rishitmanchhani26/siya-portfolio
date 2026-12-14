@@ -23,23 +23,22 @@ img{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
-#why{background:#E9C9C4}
-.why{max-width:1180px;margin:0 auto;padding:clamp(28px,5vw,64px) clamp(20px,4vw,56px) clamp(40px,6vw,80px);border-radius:6px;
-  background-color:#FFF8EA;background-image:linear-gradient(#6DA5C230 1px,transparent 1px),linear-gradient(90deg,#6DA5C230 1px,transparent 1px);background-size:40px 40px;box-shadow:0 30px 60px -36px #3E060788}
-.why-top{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px clamp(24px,6vw,80px)}
-.why h2{margin:0;font:400 clamp(40px,5.4vw,76px)/.98 "DM Serif Display",serif;font-style:normal;text-transform:uppercase;color:var(--red);letter-spacing:-.01em}
-.why-k{margin:clamp(6px,1vw,14px) 0 0;font:500 clamp(12px,1.1vw,15px)/1.6 "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
-.why-k b{font-weight:500;color:#4F86A6}
-.notes{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(12px,1.6vw,20px);margin-top:clamp(40px,6vw,76px)}
-.nt{position:relative;width:min(205px,40vw);min-height:190px;padding:34px 20px 22px;background:#FBEDC3;box-shadow:0 14px 22px -14px #3E060799;transform:rotate(var(--r));transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
-.nt:hover{transform:rotate(0) translateY(-6px) scale(1.03)}
-.nt .tape{position:absolute;left:50%;top:-14px;width:96px;height:28px;transform:translateX(-50%) rotate(-3deg);opacity:.95;
-  background:#5A0A0B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='28'%3E%3Cg fill='%23F2B630'%3E%3Ccircle cx='7' cy='9' r='2.4'/%3E%3Ccircle cx='18' cy='20' r='2.4'/%3E%3C/g%3E%3Cg fill='%23FFF7E4'%3E%3Ccircle cx='7' cy='9' r='.9'/%3E%3Ccircle cx='18' cy='20' r='.9'/%3E%3C/g%3E%3C/svg%3E");
-  clip-path:polygon(3% 0,97% 4%,100% 50%,96% 100%,2% 96%,0 50%)}
-.nt h3{margin:0 0 10px;font:700 24px/1 "Dancing Script",cursive;color:var(--red);font-style:normal}
-.nt p{margin:0;font:400 15px/1.45 "DM Serif Display",serif;color:#5A2A22}
-.st{width:26px;height:auto}
-@media(max-width:700px){.notes{display:grid;grid-template-columns:1fr 1fr;gap:30px 14px}.st{display:none}.nt{width:auto;min-height:170px;padding:30px 14px 18px}.nt p{font-size:14px}}
+#why{background:var(--bg)}
+.why{max-width:1240px;margin:0 auto}
+.why-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 40px;color:var(--red)}
+.why-top .sc{font:700 clamp(22px,2.2vw,30px)/1 "Dancing Script",cursive;color:var(--blue)}
+.why h2{margin:2px 0 0;font:400 clamp(44px,6vw,84px)/1 var(--fat);font-style:normal;color:var(--red);letter-spacing:-.01em}
+.why-k{margin:0 0 8px;font:500 clamp(12px,1.1vw,14px)/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--red)}
+.notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:clamp(28px,4vw,48px)}
+.nt{position:relative;padding:clamp(22px,2.2vw,30px);background:#FFF7E4;border-radius:24px;box-shadow:0 24px 40px -30px #3E060799;transition:transform .35s cubic-bezier(.3,1.4,.5,1),box-shadow .35s}
+.nt:hover{transform:translateY(-6px);box-shadow:0 30px 46px -28px #3E0607aa}
+.nt .ic{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;margin-bottom:18px}
+.nt .ic img{width:22px;height:22px}
+.ic-red{background:var(--red)}.ic-blue{background:var(--blue)}
+.nt h3{margin:0 0 8px;font:400 clamp(21px,1.8vw,25px)/1.15 "DM Serif Display",serif;color:var(--red);font-style:normal}
+.nt p{margin:0;font:400 15px/1.55 var(--txt);color:#5A2A22}
+@media(max-width:900px){.notes{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.nt{padding:18px}.nt h3{font-size:19px}.nt p{font-size:14px}}
 .band{padding-block:clamp(48px,7vw,110px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
@@ -419,17 +418,14 @@ footer{font-size:15px}
 <section class="band" id="why">
   <div class="why">
     <div class="why-top">
-      <h2>Why work<br>with 3085?</h2>
-      <p class="why-k">My creative approach<br><b>Story + Colour + Craft</b></p>
+      <div><span class="sc">why work with</span><h2>3085?</h2></div>
+      <p class="why-k">Story + Colour + Craft</p>
     </div>
     <div class="notes">
-      <article class="nt" style="--r:-4deg"><i class="tape"></i><h3>Personal</h3><p>Every design starts with your story, so it feels like you and never like a template.</p></article>
-      <img class="st" src="sparkle-red.svg" alt="" aria-hidden="true">
-      <article class="nt" style="--r:3deg"><i class="tape"></i><h3>Thoughtful</h3><p>Colours, type and the tiniest details, all chosen with care.</p></article>
-      <img class="st" src="sparkle-blue.svg" alt="" aria-hidden="true">
-      <article class="nt" style="--r:-2deg"><i class="tape"></i><h3>Versatile</h3><p>Invitations, logos, wedding suites and business pieces, all under one roof.</p></article>
-      <img class="st" src="sparkle-red.svg" alt="" aria-hidden="true">
-      <article class="nt" style="--r:4deg"><i class="tape"></i><h3>Easy to work with</h3><p>A good listener, quick replies, and changes made together until it feels right.</p></article>
+      <article class="nt"><span class="ic ic-red"><img src="sparkle-cream.svg" alt=""></span><h3>Personal</h3><p>Every design starts with your story, so it feels like you and never like a template.</p></article>
+      <article class="nt"><span class="ic ic-blue"><img src="sparkle-cream.svg" alt=""></span><h3>Thoughtful</h3><p>Colours, type and the tiniest details, all chosen with care.</p></article>
+      <article class="nt"><span class="ic ic-red"><img src="sparkle-cream.svg" alt=""></span><h3>Versatile</h3><p>Invitations, logos, wedding suites and business pieces, all under one roof.</p></article>
+      <article class="nt"><span class="ic ic-blue"><img src="sparkle-cream.svg" alt=""></span><h3>Easy to work with</h3><p>A good listener, quick replies, and changes made together until it feels right.</p></article>
     </div>
   </div>
 </section>
