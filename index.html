@@ -189,20 +189,20 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .finfo b{display:block;font:400 clamp(24px,2.6vw,34px)/1.1 "DM Serif Display",serif;margin-bottom:6px}
 .finfo span{font:400 clamp(14px,1.2vw,17px)/1.45 "DM Serif Display",serif;opacity:.88}
 .finfo em{display:block;margin-top:6px;font:500 12px/1 "Jost",sans-serif;font-style:normal;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
-.fnav{position:absolute;right:max(5vw,20px);top:50%;transform:translateY(-50%);z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:14px}
-.fnav .fa{margin-right:-14px}
-.fnav .fdots{flex-direction:column}
+.fnav{position:absolute;right:max(5vw,20px);top:clamp(104px,14vh,134px);z-index:3;display:flex;align-items:center}
+.fnav .fa{display:none}
+.fnav .fdots{flex-direction:row}
 .fa{width:48px;height:48px;border-radius:50%;border:1.5px solid currentColor;background:transparent;color:inherit;font:400 20px/1 "DM Serif Display",serif;cursor:pointer;transition:background .25s,color .25s}
 .fa:disabled{opacity:.35;cursor:default}
 .fa:hover:not(:disabled){background:var(--fink,#FAE7BB);color:var(--fbg,#6DA5C2)}
-.fdots{display:flex;gap:6px}
-.fdots button{display:flex;align-items:center;justify-content:flex-end;gap:10px;border:0;background:transparent;color:inherit;padding:6px 2px;cursor:pointer;font:400 18px/1.1 "DM Serif Display",serif;opacity:.6;white-space:nowrap;transition:opacity .3s,transform .3s}
-.fdots button:after{content:"";width:8px;height:8px;border-radius:50%;border:1.5px solid currentColor;flex:none;transition:background .3s,transform .3s}
+.fdots{display:flex;gap:clamp(14px,2vw,28px)}
+.fdots button{position:relative;border:0;background:transparent;color:inherit;padding:8px 0;cursor:pointer;font:500 12px/1 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.6;white-space:nowrap;transition:opacity .3s}
+.fdots button:after{content:"";position:absolute;left:0;right:.2em;bottom:0;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s}
 .fdots button:hover{opacity:.9}
-.fdots .sn{display:none}
-.fdots button.on{opacity:1;transform:translateX(-4px)}
-.fdots button.on:after{background:currentColor;transform:scale(1.3)}
-@media(max-width:700px){.car{top:37%}.cf{--cw:min(58vw,28svh*1.33)}.cf .cap{display:none}.finfo em{display:none}.fa{width:40px;height:40px;font-size:17px}.finfo b{font-size:24px}.finfo{left:0;right:0;top:auto;bottom:150px;transform:none;max-width:none;text-align:center;padding:0 20px}.fnav{right:0;left:0;top:auto;bottom:100px;transform:none;flex-direction:row;justify-content:center}.fnav .fa{display:none}.fnav .fdots{flex-direction:row;overflow-x:auto;scrollbar-width:none;padding:2px 16px;max-width:100%}.fdots button{font-size:13px;padding:7px 12px;border:1.2px solid currentColor;border-radius:99px;opacity:.75}.fdots button:after{display:none}.fdots button.on{opacity:1;transform:none;background:var(--fink,#FAE7BB);color:var(--fbg,#6DA5C2)}.fdots .ln{display:none}.fdots .sn{display:inline}.finfo span{font-size:14px;display:block;max-width:34ch;margin:0 auto}.fbig{top:40%}}
+.fdots .ln{display:none}
+.fdots button.on{opacity:1}
+.fdots button.on:after{transform:scaleX(1)}
+@media(max-width:700px){.car{top:37%}.cf{--cw:min(58vw,28svh*1.33)}.cf .cap{display:none}.finfo em{display:none}.fa{width:40px;height:40px;font-size:17px}.finfo b{font-size:24px}.finfo{left:0;right:0;top:auto;bottom:150px;transform:none;max-width:none;text-align:center;padding:0 20px}.fnav{right:0;left:0;top:auto;bottom:100px;transform:none;flex-direction:row;justify-content:center}.fnav .fa{display:none}.fnav .fdots{flex-direction:row;overflow-x:auto;scrollbar-width:none;padding:2px 16px;max-width:100%}.fdots button{font-size:13px;padding:7px 12px;border:1.2px solid currentColor;border-radius:99px;opacity:.75}.fdots button:after{display:none}.fdots button.on{opacity:1;transform:none;background:var(--fink,#FAE7BB);color:var(--fbg,#6DA5C2)}.fdots button{flex:none;letter-spacing:.02em;text-transform:none;font:400 12px/1 "DM Serif Display",serif;padding:6px 9px!important}.fnav .fdots{gap:5px;justify-content:center;padding:2px 6px;flex-wrap:wrap;overflow:visible}.finfo span{font-size:14px;display:block;max-width:34ch;margin:0 auto}.fbig{top:40%}}
 @media(prefers-reduced-motion:reduce){.cf{transition:none}}
 .folder{position:relative;border:0;background:none;padding:0;text-align:left;display:block;width:100%}
 .folder svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 14px 14px #3E060726)}
