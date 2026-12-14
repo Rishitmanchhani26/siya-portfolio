@@ -102,11 +102,11 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 @keyframes beam{0%{left:calc(var(--x0) - 4%);opacity:0}8%{left:var(--x0);opacity:1}12%{left:var(--x0)}40%{left:calc(var(--x0) + var(--w))}52%{left:calc(var(--x0) + var(--w));opacity:1}62%,100%{left:calc(var(--x0) + var(--w) + 3%);opacity:0}}
 @media(prefers-reduced-motion:reduce){#front .selb{width:var(--w)}#front .dot{transform:translate(-50%,-50%) scale(1)}#front .dot.d2{left:calc(var(--x0) + var(--w))}}
 
-#front .by{margin:clamp(30px,5vw,60px) 0 0;font:500 clamp(13px,1.3vw,17px)/1 "Jost",sans-serif;letter-spacing:.42em;text-transform:uppercase;color:var(--red);opacity:0;transform:translateY(12px);transition:opacity .9s ease,transform .9s cubic-bezier(.3,1.3,.5,1)}
+#front .by{margin:clamp(48px,7.5vw,96px) 0 0;font:500 clamp(15px,1.55vw,20px)/1 "Jost",sans-serif;letter-spacing:.42em;text-transform:uppercase;color:var(--red);opacity:0;transform:translateY(12px);transition:opacity .9s ease,transform .9s cubic-bezier(.3,1.3,.5,1)}
 #front .by.on{opacity:1;transform:none}
 #front .tag{margin:clamp(18px,3vw,34px) 0 0;font:400 clamp(17px,2vw,26px)/1.3 "DM Serif Display",serif;color:var(--blue);letter-spacing:.01em}
 #front .tag b{font-weight:400;color:#E5B55F;margin:0 .55em}
-.deco{position:absolute;width:clamp(60px,9vw,130px);opacity:.95;pointer-events:none;animation:drift 9s ease-in-out infinite}
+.deco{position:absolute;width:clamp(60px,9vw,130px);opacity:.4;pointer-events:none;animation:drift 9s ease-in-out infinite}
 .deco.s2{animation-duration:11s;animation-delay:-3s}.deco.s3{animation-duration:13s;animation-delay:-6s}
 @keyframes drift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(14deg)}}
 .hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);font:500 13px/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:10px;white-space:nowrap}
