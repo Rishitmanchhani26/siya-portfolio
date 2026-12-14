@@ -85,12 +85,15 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 @keyframes beam{0%{left:calc(var(--x0) - 4%);opacity:0}8%{left:var(--x0);opacity:1}12%{left:var(--x0)}40%{left:calc(var(--x0) + var(--w))}52%{left:calc(var(--x0) + var(--w));opacity:1}62%,100%{left:calc(var(--x0) + var(--w) + 3%);opacity:0}}
 @media(prefers-reduced-motion:reduce){#front .selb{width:var(--w)}#front .dot{transform:translate(-50%,-50%) scale(1)}#front .dot.d2{left:calc(var(--x0) + var(--w))}}
 
+#front .by{margin:clamp(10px,2vw,22px) 0 0;font:400 clamp(22px,2.6vw,36px)/1.1 "DM Serif Display",serif;color:var(--red);letter-spacing:.04em;opacity:0;transform:translateY(12px);transition:opacity .9s ease,transform .9s cubic-bezier(.3,1.3,.5,1)}
+#front .by i{font-style:italic;color:var(--blue);margin-right:.25em;font-size:.8em}
+#front .by.on{opacity:1;transform:none}
 #front .tag{margin:clamp(18px,3vw,34px) 0 0;font:400 clamp(17px,2vw,26px)/1.3 "DM Serif Display",serif;color:var(--blue);letter-spacing:.01em}
 #front .tag b{font-weight:400;color:#E5B55F;margin:0 .55em}
 .deco{position:absolute;width:clamp(60px,9vw,130px);opacity:.95;pointer-events:none;animation:drift 9s ease-in-out infinite}
 .deco.s2{animation-duration:11s;animation-delay:-3s}.deco.s3{animation-duration:13s;animation-delay:-6s}
 @keyframes drift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(14deg)}}
-.hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);font:400 15px/1 "DM Serif Display",serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:10px;white-space:nowrap}
+.hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);font:500 13px/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:10px;white-space:nowrap}
 .hint span{display:inline-block;animation:bob 1.6s ease-in-out infinite}
 /* studio: laptop with a time-lapse */
 #studio{position:relative;padding:clamp(84px,9vw,100px) max(4vw,12px) clamp(60px,8vw,110px);text-align:center;overflow:hidden}
@@ -144,7 +147,7 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .cur{position:absolute;left:0;top:0;width:2.1cqw;z-index:9;transition:transform .55s cubic-bezier(.45,.05,.25,1);will-change:transform;filter:drop-shadow(0 .15cqw .2cqw #0004)}
 .cur.click{animation:clk .25s}
 @keyframes clk{50%{scale:.8}}
-#studio .tl2{margin:clamp(26px,4vw,44px) auto 0;max-width:30ch;font:700 clamp(24px,2.6vw,36px)/1.25 "Dancing Script",cursive;color:var(--red)}
+#studio .tl2{margin:clamp(26px,4vw,44px) auto 0;max-width:24ch;font:italic 400 clamp(26px,3vw,42px)/1.2 "IM Fell Double Pica",serif;color:var(--red)}
 #studio .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:clamp(28px,4vw,44px)}
 @media(max-width:600px){#front .s3{display:none}}
 /* invite artboard (shared by screen and product) */
@@ -154,8 +157,8 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .sec-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:clamp(28px,4vw,48px)}
 .sec-h h2{font-size:clamp(34px,4.6vw,56px)}
 .sec-h p{max-width:46ch;margin:0;color:var(--soft)}
-#work{position:relative;height:460vh;background:#6DA5C2}
-.fstage{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--fbg,#6DA5C2);color:var(--fink,#FAE7BB)}
+#work{position:relative;height:100svh;min-height:620px;background:#6DA5C2}
+.fstage{position:relative;height:100%;overflow:hidden;background:var(--fbg,#6DA5C2);color:var(--fink,#FAE7BB)}
 .fbig{position:absolute;left:0;right:0;top:44%;height:1em;margin-top:-.5em;font:400 clamp(90px,21vw,330px)/1 var(--fat);text-align:center;white-space:nowrap;pointer-events:none;overflow:hidden}
 .fbig span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--fword,#ffffff33);will-change:transform,opacity}
 .fhead{position:absolute;left:max(5vw,16px);top:clamp(90px,12vh,120px);z-index:3}
@@ -172,7 +175,8 @@ h1,h2{font-family:var(--script);font-weight:700;font-style:italic;letter-spacing
 .finfo em{display:block;margin-top:6px;font:500 12px/1 "Jost",sans-serif;font-style:normal;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
 .fnav{position:absolute;left:50%;bottom:clamp(24px,5vh,44px);transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:16px}
 .fa{width:48px;height:48px;border-radius:50%;border:1.5px solid currentColor;background:transparent;color:inherit;font:400 20px/1 "DM Serif Display",serif;cursor:pointer;transition:background .25s,color .25s}
-.fa:hover{background:var(--fink,#FAE7BB);color:var(--fbg,#6DA5C2)}
+.fa:disabled{opacity:.35;cursor:default}
+.fa:hover:not(:disabled){background:var(--fink,#FAE7BB);color:var(--fbg,#6DA5C2)}
 .fdots{display:flex;gap:9px}
 .fdots button{width:12px;height:12px;border-radius:50%;border:1.5px solid currentColor;background:transparent;padding:0;cursor:pointer;transition:transform .25s,background .25s}
 .fdots button.on{background:currentColor;transform:scale(1.2)}
@@ -262,7 +266,7 @@ dialog[data-kind="custom"] .samp .frame img,dialog[data-kind="card"] .samp .fram
 .cloud .bump{position:absolute;border-radius:50%;background:var(--bg);z-index:-1}
 .note-card{background:var(--bg);border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:0 30px 50px -30px #3E060799;min-height:360px}
 .note-card h3{font-size:clamp(28px,3.2vw,40px);margin-bottom:12px}
-.note-card .k{font:700 clamp(28px,2.6vw,34px)/1.1 "Dancing Script",cursive;color:var(--blue);margin:0 0 6px;transform:rotate(-2deg);transform-origin:0 50%}
+.note-card .k{font:italic 400 clamp(26px,2.4vw,32px)/1.1 "DM Serif Display",serif;color:var(--blue);margin:0 0 6px;letter-spacing:.01em}
 .note-card ol{padding-left:1.2em;margin:10px 0 0}.note-card li{margin-bottom:8px}
 .note-card li::marker{font:800 17px var(--disp);color:var(--kraft)}
 .tap{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
@@ -342,6 +346,7 @@ footer{font-size:15px}
       <span class="dot d1" aria-hidden="true"></span><span class="dot d2" aria-hidden="true"></span>
       <svg class="ibeam" viewBox="0 0 12 24" aria-hidden="true"><path d="M2 1.5c2 0 3 .8 4 2 1-1.2 2-2 4-2M2 22.5c2 0 3-.8 4-2 1 1.2 2 2 4 2M6 3.5v17M3.5 12h5" fill="none" stroke="#3E0607" stroke-width="1.4" stroke-linecap="round"/></svg>
     </div>
+    <p class="by" id="by"><i>by</i> Siya Kachhwani</p>
   </div>
   <div class="hint" id="hint">Scroll <span>↓</span></div>
 </section>
@@ -370,7 +375,7 @@ footer{font-size:15px}
     </div></div>
     <div class="base"></div>
   </div>
-  <p class="tl2">Your story, my pencil, and a design you'll want to keep forever.</p>
+  <p class="tl2">Every story deserves to be beautifully told.</p>
   <div class="btns"><a class="pill" href="#work">See my work</a><a class="pill ghost" href="#contact">Let's talk</a></div>
 </section>
 <section id="work">
@@ -497,7 +502,7 @@ function onScroll(){
     hint.style.opacity=(1-cl(y/120)).toFixed(3);
   });
 }
-setTimeout(()=>$("#lw").classList.add("go"),500);
+setTimeout(()=>$("#lw").classList.add("go"),500);setTimeout(()=>$("#by").classList.add("on"),reduce?0:3300);
 addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onScroll);onScroll();
 
 {
@@ -606,10 +611,11 @@ car.innerHTML=FOLDERS.map((f,i)=>`<button class="cf" type="button" data-i="${i}"
 const cfs=[...car.children];
 fdots.innerHTML=FOLDERS.map(f=>`<button type="button" aria-label="${esc(f.name)}"></button>`).join("");
 const hex=h=>[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)),mix=(a,b,t)=>{const A=hex(a),B=hex(b);return`rgb(${A.map((v,k)=>Math.round(v+(B[k]-v)*t)).join(",")})`};
-let shown=-1,fcur=0;
-const goTo=k=>{k=Math.max(0,Math.min(N-1,k));const top=work.getBoundingClientRect().top+scrollY,span=work.offsetHeight-innerHeight;scrollTo({top:top+span*(k/(N-1))+1,behavior:reduce?"auto":"smooth"})};
+let shown=-1,fcur=0,sNow=0,sGo=0,raf=0;
+const goTo=k=>{sGo=Math.max(0,Math.min(N-1,k));if(reduce){sNow=sGo;wFrame()}else if(!raf)raf=requestAnimationFrame(tick)};
+function tick(){const d=sGo-sNow;sNow=Math.abs(d)<.002?sGo:sNow+d*.085;wFrame();raf=sNow===sGo?0:requestAnimationFrame(tick)}
 function wFrame(){
-  const r=work.getBoundingClientRect(),p=cl(-r.top/Math.max(1,r.height-innerHeight)),s=p*(N-1);
+  const s=sNow;
   const W=innerWidth,cw=cfs[0].offsetWidth,gap=W<600?W*.5:Math.min(W*.27,cw*1.05);
   cfs.forEach((el,i)=>{const d=i-s,a=Math.abs(d),sc=a<1?1-a*.38:Math.max(.42,.62-(a-1)*.2);
     const x=Math.sign(d)*(a<1?a*gap:gap+(a-1)*gap*.62);
@@ -617,9 +623,9 @@ function wFrame(){
     el.style.transform=`translate(-50%,-50%) translateX(${x.toFixed(1)}px) rotateY(${spin.toFixed(1)}deg) scale(${sc.toFixed(3)})`;
     el.style.opacity=a>2.3?0:(a>1.6?(2.3-a)/.7:1).toFixed(3);el.style.zIndex=String(100-Math.round(a*10));
     el.querySelector(".cap").style.opacity=a<.5?1:.75;el.tabIndex=a>2.3?-1:0;
-    el.setAttribute("aria-label",Math.round(s)===i?`Open ${FOLDERS[i].name}`:`Go to ${FOLDERS[i].name}`)});
-  const i=Math.min(N-2,Math.floor(s)),f=s-i,t=ease(cl((f-.25)/.5));fcur=Math.round(s);
-  if(fcur!==shown){shown=fcur;const F=FOLDERS[fcur];finfo.innerHTML=`<b>${esc(F.name)}</b><span>${F.items.length} pieces. ${esc(F.blurb)}</span><em>Tap the folder to open it</em>`;[...fdots.children].forEach((d,k)=>d.classList.toggle("on",k===fcur))}
+    el.setAttribute("aria-label",Math.round(sGo)===i?`Open ${FOLDERS[i].name}`:`Show ${FOLDERS[i].name}`)});
+  const i=Math.min(N-2,Math.floor(s)),f=s-i,t=ease(cl((f-.25)/.5));fcur=Math.round(sGo);
+  if(fcur!==shown){shown=fcur;const F=FOLDERS[fcur];finfo.innerHTML=`<b>${esc(F.name)}</b><span>${F.items.length} pieces. ${esc(F.blurb)}</span><em>Tap the folder to open it</em>`;[...fdots.children].forEach((d,k)=>d.classList.toggle("on",k===fcur));$("#fPrev").disabled=fcur===0;$("#fNext").disabled=fcur===N-1}
   const A=LOOK[i],B=LOOK[i+1]||A;
   fstage.style.setProperty("--fbg",mix(A.bg,B.bg,t));fstage.style.setProperty("--fink",t<.5?A.ink:B.ink);fstage.style.color=t<.5?A.ink:B.ink;
   const fz=w=>`min(1em,${(92/(w.length*.8)).toFixed(2)}vw)`;
@@ -632,7 +638,7 @@ car.addEventListener("click",e=>{const b=e.target.closest(".cf");if(!b)return;co
 fdots.addEventListener("click",e=>{const b=e.target.closest("button");if(b)goTo([...fdots.children].indexOf(b))});
 $("#fPrev").onclick=()=>goTo(fcur-1);$("#fNext").onclick=()=>goTo(fcur+1);
 {let x0=null;car.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});car.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40)goTo(fcur+(dx<0?1:-1))},{passive:true});}
-addEventListener("scroll",()=>requestAnimationFrame(wFrame),{passive:true});addEventListener("resize",wFrame);wFrame();
+fstage.addEventListener("keydown",e=>{if(e.key==="ArrowRight")goTo(fcur+1);if(e.key==="ArrowLeft")goTo(fcur-1)});addEventListener("resize",wFrame);wFrame();
 const dlg=$("#dlg"),view=$("#view");let cur=null,vi=0;
 function openFolder(i){
   cur=FOLDERS[i];view.classList.remove("on");
