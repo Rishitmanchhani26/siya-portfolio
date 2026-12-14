@@ -77,25 +77,26 @@ nav .links a.pill{padding:11px 20px;color:#FAE7BB;font-size:17px}
 .hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);font:400 15px/1 "DM Serif Display",serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:10px;white-space:nowrap}
 .hint span{display:inline-block;animation:bob 1.6s ease-in-out infinite}
 /* studio: exploded view of an invite */
-#studio{position:relative;height:420vh;background:linear-gradient(180deg,var(--bg),#F6E3B4)}
+#studio{position:relative;height:480vh;background:linear-gradient(180deg,var(--bg),#F6E3B4)}
 .xstage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;align-items:center}
 .xstage .hl{width:min(520px,80vw);height:auto;margin-top:clamp(92px,13vh,120px);position:relative;z-index:3;will-change:transform,opacity}
 .xstage .xk{will-change:transform,opacity;margin:10px 0 0;font:400 13px/1 "DM Serif Display",serif;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);position:relative;z-index:3}
-.xwrap{position:absolute;left:0;right:0;top:0;bottom:0;perspective:2600px;perspective-origin:50% 50%}
+.xwrap{position:absolute;inset:0;perspective:2000px;perspective-origin:50% 45%}
 .x3{position:absolute;transform-style:preserve-3d;will-change:transform}
-.pl{position:absolute;inset:0;container-type:inline-size;transform-style:preserve-3d;will-change:transform;border-radius:3px}
-.pl.p0{background:#fff;box-shadow:0 30px 60px -30px #3E060799}
-.pl .ly{position:absolute;height:auto;max-width:none}
-.pl .sheet{position:absolute;inset:0;border-radius:3px;border:1px solid #6B0B0C;background:#ffffff14;opacity:var(--sh,0)}
-.pl .mk{position:absolute;right:0;top:50%;width:1px;height:1px}
-.pl .tx{left:52%;width:40%;display:flex;flex-direction:column;align-items:center;text-align:center;font:400 3.7cqw/1.35 "IM Fell Double Pica",serif;color:#7F4F0B}
-.pl .tx .b{color:#2A5DB0}.pl .tx .o{font-style:italic;font-size:4.6cqw;color:#F0A945}
-.xl{position:absolute;left:0;top:0;z-index:4;display:flex;align-items:center;gap:10px;opacity:0;pointer-events:none;will-change:transform,opacity}
-.xl i{display:block;height:1px;width:clamp(24px,5vw,70px);background:var(--red);position:relative}
-.xl i:before{content:"";position:absolute;left:-3px;top:-3px;width:7px;height:7px;border-radius:50%;background:var(--red)}
-.xl div{font:400 clamp(15px,1.4vw,19px)/1.15 "DM Serif Display",serif;color:var(--red);white-space:nowrap}
-.xl small{display:block;font:400 clamp(11px,.95vw,13px)/1.3 "DM Serif Display",serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-top:3px}
-.xl .chips{display:flex;gap:5px;margin-top:6px}.xl .chips b{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}
+.pl{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform;border-radius:4px}
+.pl:first-child{box-shadow:0 30px 60px -28px #3E0607aa}
+.pl .ly{position:absolute;height:auto;max-width:none;z-index:1}
+.pl .sheet{position:absolute;inset:0;border-radius:4px;background:#0F1F3F;box-shadow:inset 0 0 0 1px #F3E2B3aa,0 24px 40px -20px #0F1F3Fcc;opacity:var(--sh,0)}
+.pl:first-child .sheet{background:none}
+.pl .mk{position:absolute;width:1px;height:1px}.pl .mt{left:50%;top:0}.pl .mb{left:50%;bottom:0}.pl .mr{right:0;top:50%}
+.xl{position:absolute;left:0;top:0;z-index:4;opacity:0;pointer-events:none;will-change:transform,opacity;text-align:center}
+.xl>div{font:400 clamp(15px,1.3vw,18px)/1.15 "DM Serif Display",serif;color:var(--red);white-space:nowrap}
+.xl em{display:block;font:400 11px/1 "DM Serif Display",serif;font-style:normal;letter-spacing:.2em;color:var(--blue);margin-bottom:4px}
+.xl small{display:block;font:400 clamp(10.5px,.85vw,12px)/1.3 "DM Serif Display",serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-top:3px}
+.xl .chips{display:flex;gap:5px;margin-top:6px;justify-content:center}.xl .chips b{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 1px #0003}
+.xl:before{content:"";position:absolute;left:50%;width:1px;height:18px;background:var(--red);opacity:.6}
+.xl.up:before{top:100%}.xl.dn:before{bottom:100%}
+@media(max-width:700px){.xl:before{display:none}.xl>div{font-size:12px;white-space:normal;width:28vw}.xl small{font-size:8.5px;letter-spacing:.08em}.xl .chips{display:none}.xl em{display:none}}
 .xstep{position:absolute;bottom:clamp(18px,4vh,36px);left:50%;transform:translateX(-50%);font:400 13px/1 "DM Serif Display",serif;letter-spacing:.24em;text-transform:uppercase;color:var(--red);z-index:3;white-space:nowrap}
 @media(max-width:600px){.xl i{width:16px}.xl div{font-size:13px;white-space:normal;max-width:38vw}.xl small{font-size:9.5px;letter-spacing:.1em}.xl .chips b{width:11px;height:11px}}
 @media(max-width:600px){#front .s3{display:none}}
@@ -295,18 +296,8 @@ footer{font-size:15px}
     <h2 class="sr">Beautifully designed, thoughtfully created</h2>
     <img class="hl" src="headline.webp" alt="" width="1400" height="309">
     <p class="xk">Every layer, on show</p>
-    <div class="xwrap"><div class="x3" id="x3" role="img" aria-label="An invitation separating into its layers: paper, watercolour, illustration, stickers and typography">
-      <div class="pl p0"><img class="ly" src="inv/bg.webp" alt="" style="left:0;top:0;width:100%"><span class="sheet"></span><span class="mk"></span></div>
-      <div class="pl p1"><img class="ly" src="inv/wash.webp" alt="" style="left:0;top:0;width:58.61%"><span class="sheet"></span><span class="mk"></span></div>
-      <div class="pl p2"><img class="ly" src="inv/sun.webp" alt="" style="left:0;top:0;width:63.09%"><span class="sheet"></span><span class="mk"></span></div>
-      <div class="pl p3"><img class="ly" src="inv/cloudA.webp" alt="" style="left:0;top:0;width:33.56%"><img class="ly" src="inv/starA.webp" alt="" style="left:5.26%;top:0;width:32.55%"><img class="ly" src="inv/cloudB.webp" alt="" style="left:0;top:75.26%;width:45.53%"><img class="ly" src="inv/starB.webp" alt="" style="left:0;top:77.41%;width:26.96%"><img class="ly" src="inv/moon.webp" alt="" style="left:7.94%;top:66.35%;width:37.58%"><img class="ly" src="inv/teddy.webp" alt="" style="left:0;top:55.77%;width:40.83%"><span class="sheet"></span><span class="mk"></span></div>
-      <div class="pl p4"><img class="ly" src="inv/title1.webp" alt="" style="left:59.73%;top:3.1%;width:24.94%"><img class="ly" src="inv/title2.webp" alt="" style="left:52.13%;top:10.58%;width:40.83%"><img class="ly" src="inv/sp1.webp" alt="" style="left:69.35%;top:22.51%;width:6.6%"><img class="ly" src="inv/t20.webp" alt="" style="left:56.04%;top:29%;width:31.54%"><img class="ly" src="inv/t21.webp" alt="" style="left:60.29%;top:45%;width:25.95%"><img class="ly" src="inv/sp2.webp" alt="" style="left:69.35%;top:50.3%;width:6.71%"><div class="ly tx" style="top:55%"><span>Sunday, 14 March 2027</span><span>5 pm onwards</span></div><img class="ly" src="inv/sp3.webp" alt="" style="left:71.14%;top:64.2%;width:3.13%"><div class="ly tx" style="top:67.6%"><span>The Garden House</span><span>Ahmedabad</span></div><img class="ly" src="inv/line.webp" alt="" style="left:56.49%;top:83.6%;width:32.44%"><div class="ly tx" style="top:86.2%"><span class="b">With love,</span><span class="o">Riya &amp; Aarav</span></div><span class="sheet"></span><span class="mk"></span></div>
-    </div></div>
-    <div class="xl"><i></i><div>Paper<small>Warm cream stock</small><span class="chips"><b style="background:#FFF3E2"></b></span></div></div>
-    <div class="xl"><i></i><div>Watercolour sky<small>Hand-painted washes</small></div></div>
-    <div class="xl"><i></i><div>Hero illustration<small>The sleepy sun</small></div></div>
-    <div class="xl"><i></i><div>Stickers<small>Clouds, stars, moon &amp; teddy</small></div></div>
-    <div class="xl"><i></i><div>Typography &amp; colour<small>IM Fell · Jimmy Script</small><span class="chips"><b style="background:#F0A945"></b><b style="background:#2A5DB0"></b><b style="background:#7F4F0B"></b></span></div></div>
+    <div class="xwrap"><div class="x3" id="x3" role="img" aria-label="A pre-reception invitation separating into its seven layers: night sky, moonlight, botanical frame, illustration, gold flourish, details and script lettering"><div class="pl"><img class="ly" src="rd/sky.webp" alt="" style="left:0.0%;top:0.0%;width:100.0%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="rd/moon.webp" alt="" style="left:74.94%;top:11.77%;width:17.23%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="rd/fol.webp" alt="" style="left:0.0%;top:0.0%;width:100.0%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="rd/couple.webp" alt="" style="left:69.13%;top:56.96%;width:30.76%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="rd/flourish.webp" alt="" style="left:17.0%;top:47.97%;width:70.36%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="rd/details.webp" alt="" style="left:25.73%;top:17.18%;width:52.13%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div><div class="pl"><img class="ly" src="rd/script.webp" alt="" style="left:16.67%;top:26.41%;width:71.92%"><span class="sheet"></span><span class="mk mt"></span><span class="mk mb"></span><span class="mk mr"></span></div></div></div>
+    <div class="xl"><div><em>01</em>Night sky<small>Painted backdrop</small></div></div><div class="xl"><div><em>02</em>Moonlight<small>A soft glow</small></div></div><div class="xl"><div><em>03</em>Botanical frame<small>Palms &amp; foliage</small></div></div><div class="xl"><div><em>04</em>Illustration<small>The couple</small></div></div><div class="xl"><div><em>05</em>Gold flourish<small>Hand-drawn ornament</small></div></div><div class="xl"><div><em>06</em>Details<small>Libre Baskerville</small><span class="chips"><b style="background:#F3E2B3"></b><b style="background:#13274B"></b></span></div></div><div class="xl"><div><em>07</em>Script lettering<small>Symphony Pro</small><span class="chips"><b style="background:#E8C77A"></b></span></div></div>
     <p class="xstep" id="xstep">Scroll to take it apart</p>
   </div>
 </section>
@@ -450,26 +441,36 @@ addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onS
 const sec=$("#studio"),stage=$("#xstage"),x3=$("#x3"),pls=[...x3.querySelectorAll(".pl")],labs=[...stage.querySelectorAll(".xl")],step=$("#xstep");
 let X={};const HL=[$("#xstage .hl"),$("#xstage .xk")];
 function xLayout(){
-  const W=stage.clientWidth,H=stage.clientHeight,ph=W<600;
+  const W=stage.clientWidth,H=stage.clientHeight,ph=W<700;
   const top=$("#xstage .xk").getBoundingClientRect().bottom-stage.getBoundingClientRect().top;
-  const avail=H-top-60;
-  const cw=Math.min(380,W*(ph?.44:.3),avail*.711*.92),ch=cw*1257/894;
-  X={W,H,ph,cw,ch,cx:W/2,ex:W*(ph?.42:.42),cy:top+16+avail/2};
-  Object.assign(x3.style,{width:cw+"px",height:ch+"px",left:(X.cx-cw/2)+"px",top:(X.cy-ch/2)+"px"});
+  const avail=H-top-60,n=pls.length;
+  let cw,ch;
+  if(ph){cw=Math.min(W*.27,(H-230)/(3*1.42)*894/1257);ch=cw*1257/894;}
+  else{cw=Math.min(250,W*.92/6.6,(H-260)*.711);ch=cw*1257/894;}
+  const fcw=Math.min(ph?W*.62:340,avail*.711*.92),fs=fcw/cw;
+  X={W,H,ph,cw,ch,n,fs,cy0:top+14+avail/2,cyE:ph?H*.47:H*.5,dx:ph?0:(W*.92-cw)/((n-1)*.95),dy:ch*.36};
+  Object.assign(x3.style,{width:cw+"px",height:ch+"px",left:(W/2-cw/2)+"px",top:"0px"});
+  labs.forEach((l,i)=>{l.classList.toggle("up",!ph&&i%2===0);l.classList.toggle("dn",!ph&&i%2===1)});
   xFrame();
 }
 function xFrame(){
   const r=sec.getBoundingClientRect(),p=reduce?.5:cl(-r.top/Math.max(1,r.height-innerHeight));
-  const e=seg(p,.06,.42)*(1-seg(p,.66,.94));
-  const {cw,ch,ph,H,cy}=X,gap=cw*(ph?.34:.3),rx=e*52,stack=4*gap*Math.sin(rx*Math.PI/180);
-  const dy=e*(H*.52-cy)+stack*.5,dx=e*(X.ex-X.cx);
-  x3.style.transform=`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) rotateX(${rx.toFixed(2)}deg) rotateZ(${(e*-30).toFixed(2)}deg)`;
-  const ho=1-cl(e*1.6);HL.forEach(h=>{h.style.opacity=ho.toFixed(3);h.style.transform=`translateY(${(-e*40).toFixed(1)}px)`});
-  pls.forEach((pl,i)=>{pl.style.transform=`translateZ(${(e*i*gap).toFixed(1)}px)`;pl.style.setProperty("--sh",(e*.5).toFixed(3))});
-  const lo=cl((e-.55)/.35);
-  labs.forEach((l,i)=>{const m=pls[i].querySelector(".mk").getBoundingClientRect(),s=stage.getBoundingClientRect();
-    l.style.transform=`translate(${(m.left-s.left+6).toFixed(1)}px,${(m.top-s.top).toFixed(1)}px) translateY(-50%)`;l.style.opacity=lo.toFixed(3)});
-  step.textContent=p<.06?"Scroll to take it apart":p<.66?"Every layer, built by hand":"…and back together";
+  const e=seg(p,.05,.4)*(1-seg(p,.7,.95));
+  const {W,H,ph,cw,ch,n,fs,cy0,cyE,dx,dy}=X,mid=(n-1)/2;
+  const cy=lerp(cy0,cyE,cl(e*2)),sc=lerp(fs,1,cl(e*2.2));
+  const lx=ph?W/2:W*.47;
+  x3.style.transform=`translate(${(lerp(W/2,lx,cl(e*2))-W/2).toFixed(1)}px,${(cy-ch/2).toFixed(1)}px) scale(${sc.toFixed(4)}) rotateX(${(e*(ph?8:6)).toFixed(2)}deg) rotateY(${(e*(ph?0:-16)).toFixed(2)}deg)`;
+  pls.forEach((pl,i)=>{const ei=ease(cl(e*1.5-(n-1-i)*.07));
+    const row=Math.floor(i/3),col=row===2?1:i%3,tx=ph?(col-1)*cw*1.14:(i-mid)*dx,ty=ph?(row-1)*ch*1.42:0,tz=i*(ph?4:26);
+    pl.style.transform=`translate3d(${(tx*ei).toFixed(1)}px,${(ty*ei).toFixed(1)}px,${(tz*ei).toFixed(1)}px)`;
+    pl.style.setProperty("--sh",(cl(e*1.4)*.92).toFixed(3))});
+  const ho=1-cl(e*1.8);HL.forEach(h=>{h.style.opacity=ho.toFixed(3);h.style.transform=`translateY(${(-e*40).toFixed(1)}px)`});
+  const lo=cl((e-.6)/.3),s=stage.getBoundingClientRect();
+  labs.forEach((l,i)=>{const up=!ph&&i%2===0,m=pls[i].querySelector(up?".mt":".mb").getBoundingClientRect();
+    const x=m.left-s.left,y=m.top-s.top;
+    l.style.transform=ph?`translate(${x.toFixed(1)}px,${(y+6).toFixed(1)}px) translateX(-50%)`:`translate(${x.toFixed(1)}px,${(y+(up?-22:22)).toFixed(1)}px) translate(-50%,${up?"-100%":"0"})`;
+    l.style.opacity=lo.toFixed(3)});
+  step.textContent=p<.05?"Scroll to take it apart":p<.7?"Seven layers, built by hand":"…and back together";
 }
 addEventListener("scroll",()=>requestAnimationFrame(xFrame),{passive:true});addEventListener("resize",xLayout);
 xLayout();if(document.fonts)document.fonts.ready.then(xLayout);
