@@ -23,6 +23,23 @@ img{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+#why{background:#E9C9C4}
+.why{max-width:1180px;margin:0 auto;padding:clamp(28px,5vw,64px) clamp(20px,4vw,56px) clamp(40px,6vw,80px);border-radius:6px;
+  background-color:#FFF8EA;background-image:linear-gradient(#6DA5C230 1px,transparent 1px),linear-gradient(90deg,#6DA5C230 1px,transparent 1px);background-size:40px 40px;box-shadow:0 30px 60px -36px #3E060788}
+.why-top{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px clamp(24px,6vw,80px)}
+.why h2{margin:0;font:400 clamp(40px,5.4vw,76px)/.98 "DM Serif Display",serif;font-style:normal;text-transform:uppercase;color:var(--red);letter-spacing:-.01em}
+.why-k{margin:clamp(6px,1vw,14px) 0 0;font:500 clamp(12px,1.1vw,15px)/1.6 "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.why-k b{font-weight:500;color:#4F86A6}
+.notes{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(12px,1.6vw,20px);margin-top:clamp(40px,6vw,76px)}
+.nt{position:relative;width:min(205px,40vw);min-height:190px;padding:34px 20px 22px;background:#FBEDC3;box-shadow:0 14px 22px -14px #3E060799;transform:rotate(var(--r));transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.nt:hover{transform:rotate(0) translateY(-6px) scale(1.03)}
+.nt .tape{position:absolute;left:50%;top:-14px;width:96px;height:28px;transform:translateX(-50%) rotate(-3deg);opacity:.95;
+  background:#5A0A0B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='28'%3E%3Cg fill='%23F2B630'%3E%3Ccircle cx='7' cy='9' r='2.4'/%3E%3Ccircle cx='18' cy='20' r='2.4'/%3E%3C/g%3E%3Cg fill='%23FFF7E4'%3E%3Ccircle cx='7' cy='9' r='.9'/%3E%3Ccircle cx='18' cy='20' r='.9'/%3E%3C/g%3E%3C/svg%3E");
+  clip-path:polygon(3% 0,97% 4%,100% 50%,96% 100%,2% 96%,0 50%)}
+.nt h3{margin:0 0 10px;font:700 24px/1 "Dancing Script",cursive;color:var(--red);font-style:normal}
+.nt p{margin:0;font:400 15px/1.45 "DM Serif Display",serif;color:#5A2A22}
+.st{width:26px;height:auto}
+@media(max-width:700px){.notes{display:grid;grid-template-columns:1fr 1fr;gap:30px 14px}.st{display:none}.nt{width:auto;min-height:170px;padding:30px 14px 18px}.nt p{font-size:14px}}
 .band{padding-block:clamp(48px,7vw,110px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
@@ -242,8 +259,8 @@ dialog[data-kind="custom"] .samp .frame img,dialog[data-kind="card"] .samp .fram
 .siya{display:block;width:100%;height:auto}
 .hsw{position:absolute;inset:clamp(10px,2vw,22px)}
 .item{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;padding:0;border-radius:50%;background:transparent;display:grid;place-items:center;z-index:2}
-.item::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px #FFF7E4cc}
-.item::after{content:"";position:absolute;inset:6px;border-radius:50%;border:2px solid var(--red);animation:ping 2.2s cubic-bezier(.2,.6,.4,1) infinite;opacity:0}
+.item::before{content:"";width:16px;height:16px;border-radius:50%;background:#F2B630;box-shadow:0 0 0 4px #FFF7E4e6,0 2px 8px #3E060755;transition:transform .2s}
+.item::after{content:"";position:absolute;inset:6px;border-radius:50%;border:2px solid #F2B630;animation:ping 2.2s cubic-bezier(.2,.6,.4,1) infinite;opacity:0}
 .item:nth-of-type(2n)::after{animation-delay:-.7s}.item:nth-of-type(3n)::after{animation-delay:-1.4s}
 @keyframes ping{0%{transform:scale(.5);opacity:.9}100%{transform:scale(1.7);opacity:0}}
 .item .lbl{position:absolute;left:50%;bottom:calc(100% + 4px);transform:translate(-50%,4px);opacity:0;background:var(--red);color:#FFF7E4;font:500 13px var(--txt);padding:6px 12px;border-radius:99px;white-space:nowrap;pointer-events:none;transition:opacity .25s,transform .25s}
@@ -381,7 +398,7 @@ footer{font-size:15px}
 <section id="work">
   <div class="fstage" id="fstage">
     <div class="fbig" aria-hidden="true"><span id="fw0"></span><span id="fw1"></span></div>
-    <div class="fhead"><span class="sc">explore my</span><h2>Work</h2></div>
+    <div class="fhead"><span class="sc">explore my</span><h2>WORK</h2></div>
     <div class="car" id="car"></div>
     <div class="finfo" id="finfo" aria-live="polite"></div>
     <div class="fnav"><button class="fa" id="fPrev" type="button" aria-label="Previous folder">↑</button><div class="fdots" id="fdots"></div><button class="fa" id="fNext" type="button" aria-label="Next folder">↓</button></div>
@@ -398,6 +415,24 @@ footer{font-size:15px}
   <div class="samples" id="samples"></div>
   <p class="note" id="phNote">Placeholder pieces for now. My real samples go in these slots.</p>
 </dialog>
+
+<section class="band" id="why">
+  <div class="why">
+    <div class="why-top">
+      <h2>Why work<br>with 3085?</h2>
+      <p class="why-k">My creative approach<br><b>Story + Colour + Craft</b></p>
+    </div>
+    <div class="notes">
+      <article class="nt" style="--r:-4deg"><i class="tape"></i><h3>Personal</h3><p>Every design starts with your story, so it feels like you and never like a template.</p></article>
+      <img class="st" src="sparkle-red.svg" alt="" aria-hidden="true">
+      <article class="nt" style="--r:3deg"><i class="tape"></i><h3>Thoughtful</h3><p>Colours, type and the tiniest details, all chosen with care.</p></article>
+      <img class="st" src="sparkle-blue.svg" alt="" aria-hidden="true">
+      <article class="nt" style="--r:-2deg"><i class="tape"></i><h3>Versatile</h3><p>Invitations, logos, wedding suites and business pieces, all under one roof.</p></article>
+      <img class="st" src="sparkle-red.svg" alt="" aria-hidden="true">
+      <article class="nt" style="--r:4deg"><i class="tape"></i><h3>Easy to work with</h3><p>A good listener, quick replies, and changes made together until it feels right.</p></article>
+    </div>
+  </div>
+</section>
 
 <section class="band" id="about">
   <svg class="swoosh" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 760C260 740 380 520 600 470S980 520 1120 300 1400 80 1500 60" fill="none" stroke="#FAE7BB" stroke-width="90" stroke-linecap="round"/></svg>
